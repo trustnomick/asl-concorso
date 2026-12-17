@@ -1,0 +1,3261 @@
+{
+ "topics": {
+  "cost": "Costituzione",
+  "amm": "Diritto amministrativo",
+  "pa": "Pubblico impiego, trasparenza e privacy",
+  "san": "Legislazione sanitaria",
+  "log": "Logica e cultura generale"
+ },
+ "questions": [
+  {
+   "id": "q001",
+   "t": "cost",
+   "q": "Secondo l'art. 97 della Costituzione, i pubblici uffici sono organizzati in modo che siano assicurati:",
+   "a": [
+    "il buon andamento e l'imparzialità dell'amministrazione",
+    "l'economicità e la redditività",
+    "la segretezza e la rapidità",
+    "la territorialità e la sussidiarietà"
+   ],
+   "c": 0,
+   "e": "Art. 97, c. 2 Cost.: buon andamento e imparzialità dell'amministrazione."
+  },
+  {
+   "id": "q002",
+   "t": "cost",
+   "q": "Come si accede, di regola, agli impieghi nelle pubbliche amministrazioni (art. 97 Cost.)?",
+   "a": [
+    "Per chiamata diretta del dirigente",
+    "Mediante concorso, salvo i casi stabiliti dalla legge",
+    "Per anzianità di iscrizione ai centri per l'impiego",
+    "Per designazione politica"
+   ],
+   "c": 1,
+   "e": "Art. 97, ultimo comma Cost.: agli impieghi nelle PA si accede mediante concorso, salvo i casi stabiliti dalla legge."
+  },
+  {
+   "id": "q003",
+   "t": "cost",
+   "q": "Ai sensi dell'art. 98 Cost., i pubblici impiegati sono al servizio esclusivo:",
+   "a": [
+    "del dirigente",
+    "dell'amministrazione di appartenenza",
+    "della Nazione",
+    "del Governo"
+   ],
+   "c": 2,
+   "e": "Art. 98, c. 1 Cost.: i pubblici impiegati sono al servizio esclusivo della Nazione."
+  },
+  {
+   "id": "q004",
+   "t": "cost",
+   "q": "L'art. 32 della Costituzione tutela la salute come:",
+   "a": [
+    "interesse esclusivo dello Stato",
+    "fondamentale diritto dell'individuo e interesse della collettività",
+    "diritto riservato ai soli cittadini italiani",
+    "principio programmatico privo di valore giuridico"
+   ],
+   "c": 1,
+   "e": "Art. 32 Cost.: la Repubblica tutela la salute come fondamentale diritto dell'individuo e interesse della collettività e garantisce cure gratuite agli indigenti."
+  },
+  {
+   "id": "q005",
+   "t": "cost",
+   "q": "Secondo l'art. 117 Cost., la «tutela della salute» è materia di:",
+   "a": [
+    "legislazione esclusiva dello Stato",
+    "legislazione esclusiva delle Regioni",
+    "legislazione concorrente Stato-Regioni",
+    "competenza dei Comuni"
+   ],
+   "c": 2,
+   "e": "È materia di legislazione concorrente. La determinazione dei livelli essenziali delle prestazioni (LEA) resta invece competenza esclusiva dello Stato (art. 117, c. 2, lett. m)."
+  },
+  {
+   "id": "q006",
+   "t": "cost",
+   "q": "Secondo l'art. 1 della Costituzione, l'Italia è una Repubblica democratica fondata:",
+   "a": [
+    "sulla libertà",
+    "sul lavoro",
+    "sulla solidarietà",
+    "sull'uguaglianza"
+   ],
+   "c": 1,
+   "e": "Art. 1 Cost.: «L'Italia è una Repubblica democratica, fondata sul lavoro»."
+  },
+  {
+   "id": "q007",
+   "t": "cost",
+   "q": "Il principio di legalità dell'azione amministrativa implica che la PA:",
+   "a": [
+    "possa fare tutto ciò che non è vietato",
+    "agisca solo nei limiti e secondo le forme previste dalla legge",
+    "agisca liberamente per il pubblico interesse",
+    "agisca solo su ordine del giudice"
+   ],
+   "c": 1,
+   "e": "La PA può agire solo sulla base di un potere attribuito dalla legge e nel rispetto delle forme da essa previste (a differenza dei privati, che possono fare tutto ciò che non è vietato)."
+  },
+  {
+   "id": "q008",
+   "t": "cost",
+   "q": "Quanto dura il mandato del Presidente della Repubblica?",
+   "a": [
+    "5 anni",
+    "6 anni",
+    "7 anni",
+    "9 anni"
+   ],
+   "c": 2,
+   "e": "Art. 85 Cost.: il Presidente della Repubblica è eletto per sette anni."
+  },
+  {
+   "id": "q009",
+   "t": "cost",
+   "q": "Da quanti giudici è composta la Corte costituzionale?",
+   "a": [
+    "9",
+    "12",
+    "15",
+    "20"
+   ],
+   "c": 2,
+   "e": "Art. 135 Cost.: la Corte costituzionale è composta da quindici giudici."
+  },
+  {
+   "id": "q010",
+   "t": "amm",
+   "q": "Se la legge o i regolamenti non prevedono un termine diverso, i procedimenti amministrativi devono concludersi entro:",
+   "a": [
+    "10 giorni",
+    "30 giorni",
+    "60 giorni",
+    "90 giorni"
+   ],
+   "c": 1,
+   "e": "Art. 2, c. 2, L. 241/1990: termine ordinario di 30 giorni."
+  },
+  {
+   "id": "q011",
+   "t": "amm",
+   "q": "La legge n. 241/1990 disciplina:",
+   "a": [
+    "il procedimento amministrativo e il diritto di accesso ai documenti amministrativi",
+    "il pubblico impiego",
+    "i contratti pubblici",
+    "la tutela dei dati personali"
+   ],
+   "c": 0,
+   "e": "«Nuove norme in materia di procedimento amministrativo e di diritto di accesso ai documenti amministrativi»."
+  },
+  {
+   "id": "q012",
+   "t": "amm",
+   "q": "Ai sensi dell'art. 3 L. 241/1990, ogni provvedimento amministrativo deve essere:",
+   "a": [
+    "notificato a tutti i cittadini",
+    "motivato, salvo gli atti normativi e quelli a contenuto generale",
+    "firmato dal prefetto",
+    "preceduto da un parere del Consiglio di Stato"
+   ],
+   "c": 1,
+   "e": "Obbligo di motivazione: la motivazione indica i presupposti di fatto e le ragioni giuridiche della decisione. Fanno eccezione gli atti normativi e a contenuto generale."
+  },
+  {
+   "id": "q013",
+   "t": "amm",
+   "q": "Se l'amministrazione non risponde a una richiesta di accesso documentale entro 30 giorni, la richiesta si intende:",
+   "a": [
+    "accolta",
+    "respinta",
+    "sospesa",
+    "archiviata d'ufficio"
+   ],
+   "c": 1,
+   "e": "Art. 25, c. 4, L. 241/1990: decorsi inutilmente 30 giorni la richiesta si intende respinta (silenzio-rigetto)."
+  },
+  {
+   "id": "q014",
+   "t": "amm",
+   "q": "Il preavviso di rigetto (art. 10-bis L. 241/1990) consente all'istante di presentare osservazioni scritte entro:",
+   "a": [
+    "5 giorni",
+    "10 giorni",
+    "20 giorni",
+    "30 giorni"
+   ],
+   "c": 1,
+   "e": "Entro 10 giorni dal ricevimento della comunicazione dei motivi ostativi all'accoglimento dell'istanza."
+  },
+  {
+   "id": "q015",
+   "t": "amm",
+   "q": "Quali sono i vizi di legittimità del provvedimento amministrativo?",
+   "a": [
+    "Incompetenza, violazione di legge, eccesso di potere",
+    "Inopportunità, inconvenienza, incompetenza",
+    "Tardività, onerosità, inefficacia",
+    "Illiceità, simulazione, errore"
+   ],
+   "c": 0,
+   "e": "Art. 21-octies L. 241/1990: il provvedimento adottato in violazione di legge, o viziato da eccesso di potere o da incompetenza, è annullabile."
+  },
+  {
+   "id": "q016",
+   "t": "amm",
+   "q": "L'annullamento d'ufficio di un provvedimento illegittimo (art. 21-nonies L. 241/1990) deve intervenire in un termine ragionevole e comunque, per i provvedimenti ampliativi, non superiore a:",
+   "a": [
+    "30 giorni",
+    "6 mesi",
+    "12 mesi",
+    "24 mesi"
+   ],
+   "c": 2,
+   "e": "Dopo le modifiche del D.L. 77/2021 il termine massimo è di dodici mesi dall'adozione del provvedimento di autorizzazione o di attribuzione di vantaggi economici."
+  },
+  {
+   "id": "q017",
+   "t": "amm",
+   "q": "Il termine ordinario per impugnare un provvedimento amministrativo davanti al TAR è di:",
+   "a": [
+    "30 giorni",
+    "60 giorni",
+    "90 giorni",
+    "120 giorni"
+   ],
+   "c": 1,
+   "e": "60 giorni dalla notificazione o dalla piena conoscenza dell'atto (art. 29 c.p.a.)."
+  },
+  {
+   "id": "q018",
+   "t": "amm",
+   "q": "Il ricorso straordinario al Presidente della Repubblica può essere proposto entro:",
+   "a": [
+    "30 giorni",
+    "60 giorni",
+    "90 giorni",
+    "120 giorni"
+   ],
+   "c": 3,
+   "e": "Il termine è di 120 giorni (D.P.R. 1199/1971); il parere è reso dal Consiglio di Stato."
+  },
+  {
+   "id": "q019",
+   "t": "amm",
+   "q": "La posizione del privato di fronte all'esercizio del potere pubblico, che gli consente di far valere l'illegittimità dell'atto, è:",
+   "a": [
+    "il diritto soggettivo",
+    "l'interesse legittimo",
+    "l'interesse di fatto",
+    "l'obbligo giuridico"
+   ],
+   "c": 1,
+   "e": "L'interesse legittimo è la pretesa alla legittimità dell'azione amministrativa; di regola è tutelato davanti al giudice amministrativo."
+  },
+  {
+   "id": "q020",
+   "t": "amm",
+   "q": "Il Codice dei contratti pubblici attualmente in vigore è il:",
+   "a": [
+    "D.Lgs. 163/2006",
+    "D.Lgs. 50/2016",
+    "D.Lgs. 36/2023",
+    "D.Lgs. 165/2001"
+   ],
+   "c": 2,
+   "e": "Il D.Lgs. 36/2023 ha sostituito il D.Lgs. 50/2016 (efficace dal 1° luglio 2023)."
+  },
+  {
+   "id": "q021",
+   "t": "amm",
+   "q": "Il Codice dell'amministrazione digitale (CAD) è il:",
+   "a": [
+    "D.Lgs. 82/2005",
+    "D.Lgs. 196/2003",
+    "D.P.R. 445/2000",
+    "D.Lgs. 33/2013"
+   ],
+   "c": 0,
+   "e": "D.Lgs. 7 marzo 2005, n. 82."
+  },
+  {
+   "id": "q022",
+   "t": "amm",
+   "q": "Il Testo unico sulla documentazione amministrativa (autocertificazioni, dichiarazioni sostitutive) è il:",
+   "a": [
+    "D.P.R. 445/2000",
+    "D.Lgs. 165/2001",
+    "L. 241/1990",
+    "D.Lgs. 82/2005"
+   ],
+   "c": 0,
+   "e": "D.P.R. 28 dicembre 2000, n. 445."
+  },
+  {
+   "id": "q023",
+   "t": "amm",
+   "q": "Una dichiarazione sostitutiva (autocertificazione) con dati non veritieri comporta:",
+   "a": [
+    "solo una sanzione amministrativa",
+    "sanzioni penali e decadenza dai benefici ottenuti",
+    "nessuna conseguenza",
+    "solo il rinvio dell'istanza"
+   ],
+   "c": 1,
+   "e": "Artt. 75 e 76 D.P.R. 445/2000: decadenza dai benefici e responsabilità penale per dichiarazioni mendaci."
+  },
+  {
+   "id": "q024",
+   "t": "pa",
+   "q": "Il D.Lgs. 165/2001 reca:",
+   "a": [
+    "il Codice dei contratti pubblici",
+    "norme generali sull'ordinamento del lavoro alle dipendenze delle amministrazioni pubbliche",
+    "la disciplina dell'accesso civico",
+    "il riordino del SSN"
+   ],
+   "c": 1,
+   "e": "È il «Testo unico sul pubblico impiego»."
+  },
+  {
+   "id": "q025",
+   "t": "pa",
+   "q": "L'accesso civico generalizzato (D.Lgs. 33/2013) riguarda:",
+   "a": [
+    "solo i documenti soggetti a pubblicazione obbligatoria",
+    "dati e documenti ulteriori rispetto a quelli oggetto di pubblicazione obbligatoria",
+    "solo gli atti di gara",
+    "solo i dati personali del richiedente"
+   ],
+   "c": 1,
+   "e": "Art. 5, c. 2: chiunque può chiederlo, senza obbligo di motivare, nei limiti dell'art. 5-bis. L'accesso civico «semplice» riguarda invece i dati la cui pubblicazione è obbligatoria."
+  },
+  {
+   "id": "q026",
+   "t": "pa",
+   "q": "La L. 190/2012 contiene:",
+   "a": [
+    "disposizioni per la prevenzione e la repressione della corruzione e dell'illegalità nella PA",
+    "norme sull'organizzazione delle ASL",
+    "il codice degli appalti",
+    "la disciplina della privacy"
+   ],
+   "c": 0,
+   "e": "Legge anticorruzione («Severino»)."
+  },
+  {
+   "id": "q027",
+   "t": "pa",
+   "q": "Il Codice di comportamento dei dipendenti pubblici è il:",
+   "a": [
+    "D.P.R. 62/2013",
+    "D.P.R. 487/1994",
+    "D.P.R. 220/2001",
+    "D.P.R. 445/2000"
+   ],
+   "c": 0,
+   "e": "D.P.R. 16 aprile 2013, n. 62."
+  },
+  {
+   "id": "q028",
+   "t": "pa",
+   "q": "Il Regolamento UE 2016/679 (GDPR) è applicabile dal:",
+   "a": [
+    "25 maggio 2016",
+    "25 maggio 2018",
+    "1° gennaio 2019",
+    "1° gennaio 2020"
+   ],
+   "c": 1,
+   "e": "Entrato in vigore nel 2016, è direttamente applicabile in tutti gli Stati membri dal 25 maggio 2018."
+  },
+  {
+   "id": "q029",
+   "t": "pa",
+   "q": "Il Responsabile della protezione dei dati (DPO) è obbligatorio per:",
+   "a": [
+    "tutte le imprese",
+    "le autorità e gli organismi pubblici (esclusi gli organi giurisdizionali)",
+    "solo le società quotate",
+    "solo i professionisti sanitari"
+   ],
+   "c": 1,
+   "e": "Art. 37 GDPR."
+  },
+  {
+   "id": "q030",
+   "t": "pa",
+   "q": "Quale documento riunisce in un unico piano performance, anticorruzione, fabbisogni di personale e lavoro agile delle PA?",
+   "a": [
+    "PEG",
+    "PIAO",
+    "DUP",
+    "PTOF"
+   ],
+   "c": 1,
+   "e": "Il Piano integrato di attività e organizzazione (PIAO), introdotto dal D.L. 80/2021."
+  },
+  {
+   "id": "q031",
+   "t": "san",
+   "q": "Il Servizio sanitario nazionale è stato istituito con:",
+   "a": [
+    "L. 833/1978",
+    "D.Lgs. 502/1992",
+    "L. 24/2017",
+    "D.Lgs. 229/1999"
+   ],
+   "c": 0,
+   "e": "L. 23 dicembre 1978, n. 833."
+  },
+  {
+   "id": "q032",
+   "t": "san",
+   "q": "Il D.Lgs. 502/1992 e successive modifiche è noto come:",
+   "a": [
+    "legge istitutiva del SSN",
+    "decreto di riordino della disciplina in materia sanitaria",
+    "Codice della privacy",
+    "legge sulla sicurezza delle cure"
+   ],
+   "c": 1,
+   "e": "«Riordino della disciplina in materia sanitaria»: ha introdotto l'aziendalizzazione del SSN."
+  },
+  {
+   "id": "q033",
+   "t": "san",
+   "q": "Con la riforma del D.Lgs. 502/1992 le Unità sanitarie locali sono state trasformate in:",
+   "a": [
+    "consorzi di comuni",
+    "aziende con personalità giuridica pubblica e autonomia imprenditoriale",
+    "enti ministeriali",
+    "fondazioni private"
+   ],
+   "c": 1,
+   "e": "Art. 3, c. 1-bis: le USL si costituiscono in aziende con personalità giuridica pubblica e autonomia imprenditoriale."
+  },
+  {
+   "id": "q034",
+   "t": "san",
+   "q": "Sono organi dell'azienda sanitaria locale:",
+   "a": [
+    "direttore generale, collegio di direzione, collegio sindacale",
+    "consiglio comunale, giunta, sindaco",
+    "presidente, assemblea dei soci, revisore",
+    "direttore sanitario, primario, economo"
+   ],
+   "c": 0,
+   "e": "Art. 3, c. 1-quater, D.Lgs. 502/1992."
+  },
+  {
+   "id": "q035",
+   "t": "san",
+   "q": "Il direttore generale dell'ASL è coadiuvato da:",
+   "a": [
+    "direttore amministrativo e direttore sanitario",
+    "sindaco e prefetto",
+    "soli dirigenti medici",
+    "consiglio regionale"
+   ],
+   "c": 0,
+   "e": "Direttore amministrativo e direttore sanitario (in alcune Regioni anche il direttore dei servizi sociosanitari)."
+  },
+  {
+   "id": "q036",
+   "t": "san",
+   "q": "Il direttore generale dell'ASL è nominato:",
+   "a": [
+    "dal Ministro della salute",
+    "dalla Regione",
+    "dal Consiglio dei ministri",
+    "dal sindaco del comune sede"
+   ],
+   "c": 1,
+   "e": "Art. 3-bis D.Lgs. 502/1992: nomina da parte della Regione."
+  },
+  {
+   "id": "q037",
+   "t": "san",
+   "q": "I LEA (livelli essenziali di assistenza) sono attualmente definiti dal:",
+   "a": [
+    "DPCM 12 gennaio 2017",
+    "DPCM 29 novembre 2001 (ancora in vigore)",
+    "D.Lgs. 81/2008",
+    "D.M. 70/2015"
+   ],
+   "c": 0,
+   "e": "Il DPCM 12 gennaio 2017 ha aggiornato e sostituito il DPCM 29 novembre 2001."
+  },
+  {
+   "id": "q038",
+   "t": "san",
+   "q": "La L. 24/2017 (c.d. Gelli-Bianco) riguarda:",
+   "a": [
+    "la sicurezza delle cure e la responsabilità professionale degli esercenti le professioni sanitarie",
+    "il consenso informato",
+    "l'istituzione del SSN",
+    "la sicurezza sul lavoro"
+   ],
+   "c": 0,
+   "e": "«Disposizioni in materia di sicurezza delle cure e della persona assistita, nonché in materia di responsabilità professionale degli esercenti le professioni sanitarie»."
+  },
+  {
+   "id": "q039",
+   "t": "san",
+   "q": "La L. 219/2017 disciplina:",
+   "a": [
+    "consenso informato e disposizioni anticipate di trattamento (DAT)",
+    "i LEA",
+    "il riordino degli ospedali",
+    "la mobilità del personale"
+   ],
+   "c": 0,
+   "e": "«Norme in materia di consenso informato e di disposizioni anticipate di trattamento»."
+  },
+  {
+   "id": "q040",
+   "t": "san",
+   "q": "La disciplina della salute e sicurezza nei luoghi di lavoro è contenuta nel:",
+   "a": [
+    "D.Lgs. 81/2008",
+    "D.Lgs. 165/2001",
+    "L. 833/1978",
+    "D.Lgs. 118/2011"
+   ],
+   "c": 0,
+   "e": "D.Lgs. 9 aprile 2008, n. 81 (Testo unico sicurezza sul lavoro)."
+  },
+  {
+   "id": "q041",
+   "t": "san",
+   "q": "Il D.M. 77/2022 definisce:",
+   "a": [
+    "modelli e standard per lo sviluppo dell'assistenza territoriale nel SSN (Case della Comunità, ecc.)",
+    "i requisiti degli appalti sanitari",
+    "i tariffari ospedalieri",
+    "il codice deontologico"
+   ],
+   "c": 0,
+   "e": "Regolamento sull'assistenza territoriale, collegato al PNRR Missione 6."
+  },
+  {
+   "id": "q042",
+   "t": "san",
+   "q": "Il regolamento sui concorsi per il personale non dirigenziale del SSN è il:",
+   "a": [
+    "D.P.R. 220/2001",
+    "D.P.R. 487/1994",
+    "D.P.R. 445/2000",
+    "D.P.R. 62/2013"
+   ],
+   "c": 0,
+   "e": "D.P.R. 27 marzo 2001, n. 220: è la norma richiamata anche dal bando ASL Caserta."
+  },
+  {
+   "id": "q043",
+   "t": "san",
+   "q": "Quali sono i principi ispiratori del SSN?",
+   "a": [
+    "Universalità, uguaglianza ed equità",
+    "Selettività, mutualità, assicurazione",
+    "Territorialità, privatizzazione, reddito",
+    "Contribuzione, anzianità, residenza"
+   ],
+   "c": 0,
+   "e": "Il SSN si fonda sui principi di universalità, uguaglianza ed equità di accesso alle cure."
+  },
+  {
+   "id": "q044",
+   "t": "log",
+   "q": "Completa la serie: 2, 4, 8, 16, ?",
+   "a": [
+    "24",
+    "30",
+    "32",
+    "64"
+   ],
+   "c": 2,
+   "e": "Ogni numero è il doppio del precedente: 16 × 2 = 32."
+  },
+  {
+   "id": "q045",
+   "t": "log",
+   "q": "Quanto fa il 15% di 240?",
+   "a": [
+    "24",
+    "30",
+    "36",
+    "40"
+   ],
+   "c": 2,
+   "e": "240 × 15 / 100 = 36."
+  },
+  {
+   "id": "q046",
+   "t": "log",
+   "q": "Completa la serie: 3, 6, 11, 18, 27, ?",
+   "a": [
+    "36",
+    "38",
+    "40",
+    "45"
+   ],
+   "c": 1,
+   "e": "Le differenze sono 3, 5, 7, 9, quindi la prossima è 11: 27 + 11 = 38."
+  },
+  {
+   "id": "q047",
+   "t": "log",
+   "q": "Un'auto percorre 90 km in 1 ora e 30 minuti. Qual è la velocità media?",
+   "a": [
+    "45 km/h",
+    "60 km/h",
+    "75 km/h",
+    "90 km/h"
+   ],
+   "c": 1,
+   "e": "90 km / 1,5 h = 60 km/h."
+  },
+  {
+   "id": "q048",
+   "t": "log",
+   "q": "«Tutti gli impiegati dell'ufficio sono diplomati. Luca è un impiegato dell'ufficio.» Quindi:",
+   "a": [
+    "Luca è diplomato",
+    "Luca non è diplomato",
+    "tutti i diplomati sono impiegati",
+    "non si può concludere nulla"
+   ],
+   "c": 0,
+   "e": "Sillogismo: se tutti gli A sono B e Luca è A, allora Luca è B."
+  },
+  {
+   "id": "q049",
+   "t": "log",
+   "q": "Se 5 operai finiscono un lavoro in 12 giorni, quanti giorni servono a 10 operai (stesso ritmo)?",
+   "a": [
+    "4",
+    "6",
+    "8",
+    "24"
+   ],
+   "c": 1,
+   "e": "Proporzionalità inversa: 5 × 12 / 10 = 6."
+  },
+  {
+   "id": "q050",
+   "t": "log",
+   "q": "Completa la proporzione: 7 : 49 = 9 : ?",
+   "a": [
+    "63",
+    "72",
+    "81",
+    "90"
+   ],
+   "c": 2,
+   "e": "49 = 7², quindi 9² = 81."
+  },
+  {
+   "id": "q051",
+   "t": "cost",
+   "q": "La Costituzione italiana è entrata in vigore il:",
+   "a": [
+    "2 giugno 1946",
+    "22 dicembre 1947",
+    "1° gennaio 1948",
+    "27 dicembre 1947"
+   ],
+   "c": 2,
+   "e": "Approvata il 22/12/1947, promulgata il 27/12/1947, in vigore dal 1° gennaio 1948."
+  },
+  {
+   "id": "q052",
+   "t": "cost",
+   "q": "Il principio di uguaglianza sostanziale (compito della Repubblica di rimuovere gli ostacoli economici e sociali) è sancito:",
+   "a": [
+    "dall'art. 3, comma 2, Cost.",
+    "dall'art. 1 Cost.",
+    "dall'art. 21 Cost.",
+    "dall'art. 97 Cost."
+   ],
+   "c": 0,
+   "e": "L'art. 3, c. 1 sancisce l'uguaglianza formale; il c. 2 quella sostanziale."
+  },
+  {
+   "id": "q053",
+   "t": "cost",
+   "q": "Ai sensi dell'art. 28 Cost., i funzionari e i dipendenti pubblici sono direttamente responsabili degli atti compiuti in violazione di diritti secondo:",
+   "a": [
+    "le leggi penali, civili e amministrative",
+    "le sole leggi penali",
+    "il solo codice disciplinare",
+    "i soli contratti collettivi"
+   ],
+   "c": 0,
+   "e": "In questi casi la responsabilità civile si estende allo Stato e agli enti pubblici."
+  },
+  {
+   "id": "q054",
+   "t": "cost",
+   "q": "Secondo l'art. 51 Cost., tutti i cittadini possono accedere agli uffici pubblici e alle cariche elettive:",
+   "a": [
+    "in condizioni di eguaglianza, secondo i requisiti stabiliti dalla legge",
+    "solo dopo un concorso nazionale",
+    "solo se iscritti a un partito",
+    "solo dopo i 25 anni di età"
+   ],
+   "c": 0,
+   "e": "Art. 51, c. 1 Cost.; la Repubblica promuove anche le pari opportunità tra donne e uomini."
+  },
+  {
+   "id": "q055",
+   "t": "cost",
+   "q": "Secondo l'art. 54 Cost., i cittadini cui sono affidate funzioni pubbliche hanno il dovere di adempierle:",
+   "a": [
+    "con disciplina ed onore",
+    "con rapidità ed economicità",
+    "secondo le direttive del partito di maggioranza",
+    "solo se retribuiti"
+   ],
+   "c": 0,
+   "e": "Prestando giuramento nei casi stabiliti dalla legge."
+  },
+  {
+   "id": "q056",
+   "t": "cost",
+   "q": "Ai sensi dell'art. 114 Cost., la Repubblica è costituita da:",
+   "a": [
+    "Comuni, Province, Città metropolitane, Regioni e Stato",
+    "Stato e Regioni",
+    "Stato, Regioni e Comuni",
+    "Stato, Regioni, Province e ASL"
+   ],
+   "c": 0,
+   "e": "Testo introdotto dalla riforma del Titolo V (L. cost. 3/2001)."
+  },
+  {
+   "id": "q057",
+   "t": "cost",
+   "q": "L'art. 118 Cost. attribuisce le funzioni amministrative secondo i principi di:",
+   "a": [
+    "sussidiarietà, differenziazione e adeguatezza",
+    "gerarchia, competenza e territorialità",
+    "efficienza, efficacia ed economicità",
+    "legalità, tipicità e nominatività"
+   ],
+   "c": 0,
+   "e": "Le funzioni spettano di regola ai Comuni, salvo conferimento ai livelli superiori per assicurarne l'esercizio unitario."
+  },
+  {
+   "id": "q058",
+   "t": "cost",
+   "q": "Un decreto-legge non convertito in legge perde efficacia fin dall'inizio se la conversione non avviene entro:",
+   "a": [
+    "30 giorni dalla pubblicazione",
+    "45 giorni dalla pubblicazione",
+    "60 giorni dalla pubblicazione",
+    "90 giorni dalla pubblicazione"
+   ],
+   "c": 2,
+   "e": "Art. 77 Cost."
+  },
+  {
+   "id": "q059",
+   "t": "cost",
+   "q": "Il decreto legislativo è adottato dal Governo:",
+   "a": [
+    "sulla base di una legge delega che fissa principi e criteri direttivi, tempo limitato e oggetti definiti",
+    "in casi straordinari di necessità e urgenza, senza alcuna legge",
+    "su richiesta del Presidente della Repubblica",
+    "solo per recepire regolamenti UE"
+   ],
+   "c": 0,
+   "e": "Art. 76 Cost. Il decreto-legge (art. 77) è invece l'atto adottato in casi straordinari di necessità e urgenza."
+  },
+  {
+   "id": "q060",
+   "t": "cost",
+   "q": "Il referendum abrogativo (art. 75 Cost.) può essere richiesto da:",
+   "a": [
+    "500.000 elettori o 5 consigli regionali",
+    "50.000 elettori",
+    "1 milione di elettori",
+    "10 consigli regionali"
+   ],
+   "c": 0,
+   "e": "È valido se partecipa la maggioranza degli aventi diritto. Non è ammesso per leggi tributarie e di bilancio, amnistia e indulto, ratifica di trattati internazionali."
+  },
+  {
+   "id": "q061",
+   "t": "cost",
+   "q": "Dopo la riforma costituzionale del 2020, quanti sono i deputati eletti?",
+   "a": [
+    "315",
+    "400",
+    "600",
+    "630"
+   ],
+   "c": 1,
+   "e": "L. cost. 1/2020: 400 deputati e 200 senatori elettivi, dalla XIX legislatura (2022)."
+  },
+  {
+   "id": "q062",
+   "t": "cost",
+   "q": "Quale età minima occorre per essere eletti Presidente della Repubblica?",
+   "a": [
+    "40 anni",
+    "45 anni",
+    "50 anni",
+    "60 anni"
+   ],
+   "c": 2,
+   "e": "Art. 84 Cost.: 50 anni d'età e godimento dei diritti civili e politici."
+  },
+  {
+   "id": "q063",
+   "t": "cost",
+   "q": "Il Governo deve presentarsi alle Camere per ottenere la fiducia entro:",
+   "a": [
+    "5 giorni dalla sua formazione",
+    "10 giorni dalla sua formazione",
+    "30 giorni dalla sua formazione",
+    "60 giorni dalla sua formazione"
+   ],
+   "c": 1,
+   "e": "Art. 94 Cost."
+  },
+  {
+   "id": "q064",
+   "t": "cost",
+   "q": "Ai sensi dell'art. 100 Cost., la Corte dei conti è:",
+   "a": [
+    "un organo ausiliario con funzioni di controllo",
+    "un organo legislativo",
+    "un organo del Governo",
+    "un giudice ordinario di primo grado"
+   ],
+   "c": 0,
+   "e": "Esercita il controllo preventivo di legittimità sugli atti del Governo e quello successivo sulla gestione del bilancio. Ha anche giurisdizione nelle materie di contabilità pubblica (art. 103)."
+  },
+  {
+   "id": "q065",
+   "t": "cost",
+   "q": "Quante sono le Regioni a statuto speciale?",
+   "a": [
+    "3",
+    "5",
+    "6",
+    "20"
+   ],
+   "c": 1,
+   "e": "Sicilia, Sardegna, Valle d'Aosta, Trentino-Alto Adige e Friuli Venezia Giulia (art. 116 Cost.)."
+  },
+  {
+   "id": "q066",
+   "t": "cost",
+   "q": "Nella gerarchia delle fonti interne, al gradino più alto si trovano:",
+   "a": [
+    "la Costituzione e le leggi costituzionali",
+    "le leggi ordinarie",
+    "i regolamenti governativi",
+    "le consuetudini"
+   ],
+   "c": 0,
+   "e": "Seguono le leggi ordinarie e gli atti con forza di legge, poi i regolamenti, infine gli usi."
+  },
+  {
+   "id": "q067",
+   "t": "cost",
+   "q": "Il regolamento dell'Unione europea:",
+   "a": [
+    "è obbligatorio in tutti i suoi elementi e direttamente applicabile negli Stati membri",
+    "deve sempre essere recepito con legge nazionale",
+    "vincola gli Stati solo per il risultato da raggiungere",
+    "non è vincolante"
+   ],
+   "c": 0,
+   "e": "È la direttiva a vincolare per il risultato e a richiedere il recepimento."
+  },
+  {
+   "id": "q068",
+   "t": "cost",
+   "q": "Nel procedimento di revisione costituzionale (art. 138), tra le due deliberazioni di ciascuna Camera deve trascorrere un intervallo non minore di:",
+   "a": [
+    "1 mese",
+    "3 mesi",
+    "6 mesi",
+    "1 anno"
+   ],
+   "c": 1,
+   "e": "Nella seconda votazione serve la maggioranza assoluta. Se si raggiungono i 2/3 non si può chiedere il referendum."
+  },
+  {
+   "id": "q069",
+   "t": "cost",
+   "q": "Quale articolo della Costituzione riconosce e promuove le autonomie locali e prevede il più ampio decentramento amministrativo?",
+   "a": [
+    "Art. 5",
+    "Art. 10",
+    "Art. 32",
+    "Art. 139"
+   ],
+   "c": 0,
+   "e": "Art. 5: «La Repubblica, una e indivisibile, riconosce e promuove le autonomie locali»."
+  },
+  {
+   "id": "q070",
+   "t": "cost",
+   "q": "Il principio dell'equilibrio di bilancio è stato introdotto nella Costituzione con la:",
+   "a": [
+    "L. cost. 3/2001",
+    "L. cost. 1/2012",
+    "L. cost. 1/2020",
+    "L. cost. 2/1963"
+   ],
+   "c": 1,
+   "e": "La L. cost. 1/2012 ha modificato gli artt. 81, 97, 117 e 119."
+  },
+  {
+   "id": "q071",
+   "t": "cost",
+   "q": "La riforma del Titolo V che ha ridisegnato il riparto di competenze tra Stato e Regioni è stata approvata con la:",
+   "a": [
+    "L. cost. 1/2012",
+    "L. cost. 3/2001",
+    "L. cost. 1/2020",
+    "L. 833/1978"
+   ],
+   "c": 1,
+   "e": "Ha riscritto, tra gli altri, gli artt. 114, 117, 118 e 119."
+  },
+  {
+   "id": "q072",
+   "t": "cost",
+   "q": "Secondo l'art. 32, c. 2, Cost., un trattamento sanitario obbligatorio può essere imposto:",
+   "a": [
+    "solo per disposizione di legge, nel rispetto della persona umana",
+    "da qualsiasi medico",
+    "dal direttore generale dell'ASL",
+    "mai, in nessun caso"
+   ],
+   "c": 0,
+   "e": "È una riserva di legge: la legge non può comunque violare i limiti imposti dal rispetto della persona umana."
+  },
+  {
+   "id": "q073",
+   "t": "amm",
+   "q": "Secondo l'art. 1 L. 241/1990, l'attività amministrativa è retta dai criteri di:",
+   "a": [
+    "economicità, efficacia, imparzialità, pubblicità e trasparenza",
+    "rapidità, segretezza e gerarchia",
+    "discrezionalità assoluta e insindacabilità",
+    "redditività e concorrenza"
+   ],
+   "c": 0,
+   "e": "A questi si aggiungono i principi dell'ordinamento dell'Unione europea."
+  },
+  {
+   "id": "q074",
+   "t": "amm",
+   "q": "La PA non può aggravare il procedimento amministrativo se non:",
+   "a": [
+    "per straordinarie e motivate esigenze imposte dallo svolgimento dell'istruttoria",
+    "su richiesta del dirigente",
+    "per ragioni di bilancio",
+    "mai, in nessun caso"
+   ],
+   "c": 0,
+   "e": "Divieto di aggravamento: art. 1, c. 2, L. 241/1990."
+  },
+  {
+   "id": "q075",
+   "t": "amm",
+   "q": "Per i procedimenti di particolare complessità, i termini di conclusione possono essere fissati fino a un massimo di:",
+   "a": [
+    "120 giorni",
+    "150 giorni",
+    "180 giorni",
+    "365 giorni"
+   ],
+   "c": 2,
+   "e": "Art. 2 L. 241/1990: di regola fino a 90 giorni; fino a 180 nei casi indicati dalla legge. Fanno eccezione i procedimenti su cittadinanza e immigrazione."
+  },
+  {
+   "id": "q076",
+   "t": "amm",
+   "q": "I termini del procedimento possono essere sospesi per acquisire informazioni o certificazioni non già in possesso della PA:",
+   "a": [
+    "una sola volta e per un periodo non superiore a 30 giorni",
+    "più volte, senza limiti",
+    "una sola volta per 90 giorni",
+    "mai"
+   ],
+   "c": 0,
+   "e": "Art. 2, c. 7, L. 241/1990."
+  },
+  {
+   "id": "q077",
+   "t": "amm",
+   "q": "In caso di inerzia, il titolare del potere sostitutivo conclude il procedimento entro un termine pari:",
+   "a": [
+    "alla metà di quello originariamente previsto",
+    "al doppio di quello originario",
+    "a 30 giorni in ogni caso",
+    "a 10 giorni"
+   ],
+   "c": 0,
+   "e": "Art. 2, c. 9-ter, L. 241/1990."
+  },
+  {
+   "id": "q078",
+   "t": "amm",
+   "q": "Finché il dirigente non assegna la responsabilità del procedimento, è considerato responsabile:",
+   "a": [
+    "il funzionario preposto all'unità organizzativa competente",
+    "il direttore generale",
+    "l'addetto al protocollo",
+    "il segretario comunale"
+   ],
+   "c": 0,
+   "e": "Art. 5, c. 2, L. 241/1990."
+  },
+  {
+   "id": "q079",
+   "t": "amm",
+   "q": "Se il responsabile del procedimento non è competente ad adottare il provvedimento finale, l'organo competente:",
+   "a": [
+    "non può discostarsi dalle risultanze dell'istruttoria se non indicandone la motivazione",
+    "deve sempre ripetere l'istruttoria",
+    "è vincolato senza eccezioni all'istruttoria",
+    "deve chiedere un parere al TAR"
+   ],
+   "c": 0,
+   "e": "Art. 6, c. 1, lett. e), L. 241/1990."
+  },
+  {
+   "id": "q080",
+   "t": "amm",
+   "q": "In caso di conflitto di interessi, anche potenziale, il responsabile del procedimento deve:",
+   "a": [
+    "astenersi e segnalare il conflitto",
+    "proseguire, annotandolo nel fascicolo",
+    "chiedere l'autorizzazione al privato interessato",
+    "concludere il procedimento entro 10 giorni"
+   ],
+   "c": 0,
+   "e": "Art. 6-bis L. 241/1990."
+  },
+  {
+   "id": "q081",
+   "t": "amm",
+   "q": "La comunicazione di avvio del procedimento (art. 7 L. 241/1990) va data:",
+   "a": [
+    "ai destinatari degli effetti diretti, a chi per legge deve intervenire e ai controinteressati individuabili",
+    "a tutti i cittadini residenti",
+    "solo a chi ha presentato l'istanza",
+    "solo agli enti pubblici coinvolti"
+   ],
+   "c": 0,
+   "e": "Si può omettere per ragioni di impedimento derivanti da particolari esigenze di celerità."
+  },
+  {
+   "id": "q082",
+   "t": "amm",
+   "q": "Quale elemento NON deve essere obbligatoriamente indicato nella comunicazione di avvio del procedimento?",
+   "a": [
+    "L'amministrazione competente",
+    "L'oggetto del procedimento",
+    "L'ufficio e la persona responsabile",
+    "L'esito prevedibile del procedimento"
+   ],
+   "c": 3,
+   "e": "L'art. 8 richiede amministrazione, oggetto, ufficio e responsabile, termini e rimedi, data dell'istanza e ufficio dove consultare gli atti."
+  },
+  {
+   "id": "q083",
+   "t": "amm",
+   "q": "Possono intervenire nel procedimento amministrativo (art. 9 L. 241/1990):",
+   "a": [
+    "i portatori di interessi pubblici o privati e i portatori di interessi diffusi costituiti in associazioni o comitati, se possono subire un pregiudizio",
+    "solo gli avvocati",
+    "solo i destinatari del provvedimento",
+    "solo i soggetti pubblici"
+   ],
+   "c": 0,
+   "e": "Possono prendere visione degli atti e presentare memorie scritte e documenti (art. 10)."
+  },
+  {
+   "id": "q084",
+   "t": "amm",
+   "q": "Dopo il D.L. 76/2020, la comunicazione dei motivi ostativi all'accoglimento dell'istanza (art. 10-bis):",
+   "a": [
+    "sospende i termini di conclusione del procedimento",
+    "interrompe i termini, che ricominciano da capo",
+    "non ha alcun effetto sui termini",
+    "equivale al rigetto definitivo"
+   ],
+   "c": 0,
+   "e": "I termini riprendono a decorrere 10 giorni dopo la presentazione delle osservazioni o, se mancano, dalla scadenza del termine."
+  },
+  {
+   "id": "q085",
+   "t": "amm",
+   "q": "Il preavviso di rigetto (art. 10-bis L. 241/1990) NON si applica:",
+   "a": [
+    "alle procedure concorsuali e ai procedimenti previdenziali e assistenziali degli enti previdenziali",
+    "ai procedimenti a istanza di parte",
+    "alle autorizzazioni",
+    "alle concessioni"
+   ],
+   "c": 0,
+   "e": "Esclusione espressa dalla norma."
+  },
+  {
+   "id": "q086",
+   "t": "amm",
+   "q": "Gli accordi tra PA e privati, integrativi o sostitutivi del provvedimento (art. 11), devono essere stipulati:",
+   "a": [
+    "per atto scritto, a pena di nullità",
+    "anche oralmente",
+    "in forma libera",
+    "solo con atto notarile"
+   ],
+   "c": 0,
+   "e": "Le controversie rientrano nella giurisdizione esclusiva del giudice amministrativo."
+  },
+  {
+   "id": "q087",
+   "t": "amm",
+   "q": "La PA può recedere unilateralmente da un accordo con il privato (art. 11 L. 241/1990):",
+   "a": [
+    "per sopravvenuti motivi di pubblico interesse, liquidando un indennizzo",
+    "liberamente e senza conseguenze",
+    "mai",
+    "solo con il consenso del giudice"
+   ],
+   "c": 0,
+   "e": "Art. 11, c. 4."
+  },
+  {
+   "id": "q088",
+   "t": "amm",
+   "q": "Le norme sulla partecipazione al procedimento NON si applicano (art. 13 L. 241/1990):",
+   "a": [
+    "agli atti normativi, amministrativi generali, di pianificazione e di programmazione",
+    "ai procedimenti a istanza di parte",
+    "ai provvedimenti sanzionatori",
+    "ai procedimenti concorsuali"
+   ],
+   "c": 0,
+   "e": "Sono esclusi anche i procedimenti tributari."
+  },
+  {
+   "id": "q089",
+   "t": "amm",
+   "q": "La conferenza di servizi decisoria in forma semplificata si svolge:",
+   "a": [
+    "in modalità asincrona, con trasmissione telematica di comunicazioni e documenti",
+    "sempre con riunione fisica",
+    "davanti al prefetto",
+    "solo in videoconferenza obbligatoria"
+   ],
+   "c": 0,
+   "e": "Art. 14-bis L. 241/1990. Il silenzio di un'amministrazione equivale ad assenso senza condizioni."
+  },
+  {
+   "id": "q090",
+   "t": "amm",
+   "q": "Nei procedimenti a istanza di parte, salvo le eccezioni di legge, il silenzio della PA (art. 20 L. 241/1990):",
+   "a": [
+    "equivale ad accoglimento della domanda",
+    "equivale a rigetto",
+    "non ha alcun valore",
+    "obbliga il privato a ripresentare l'istanza"
+   ],
+   "c": 0,
+   "e": "È il silenzio-assenso."
+  },
+  {
+   "id": "q091",
+   "t": "amm",
+   "q": "Il silenzio-assenso NON si applica, tra l'altro, agli atti riguardanti:",
+   "a": [
+    "la salute e la pubblica incolumità",
+    "tutte le istanze presentate online",
+    "le istanze dei residenti",
+    "le domande di importo inferiore a 1.000 €"
+   ],
+   "c": 0,
+   "e": "Sono esclusi anche patrimonio culturale, ambiente, difesa, pubblica sicurezza, immigrazione, asilo e cittadinanza."
+  },
+  {
+   "id": "q092",
+   "t": "amm",
+   "q": "Con la SCIA (segnalazione certificata di inizio attività), l'attività può essere iniziata:",
+   "a": [
+    "dalla data di presentazione della segnalazione",
+    "dopo 30 giorni",
+    "dopo 60 giorni",
+    "dopo un'autorizzazione espressa"
+   ],
+   "c": 0,
+   "e": "Art. 19 L. 241/1990: la PA ha 60 giorni (30 per l'edilizia) per vietarne la prosecuzione."
+  },
+  {
+   "id": "q093",
+   "t": "amm",
+   "q": "Il provvedimento limitativo della sfera giuridica dei privati acquista efficacia (art. 21-bis L. 241/1990):",
+   "a": [
+    "con la comunicazione al destinatario",
+    "con la sola firma del dirigente",
+    "15 giorni dopo la pubblicazione all'albo",
+    "dopo 60 giorni dall'adozione"
+   ],
+   "c": 0,
+   "e": "È un atto recettizio."
+  },
+  {
+   "id": "q094",
+   "t": "amm",
+   "q": "Il potere della PA di imporre coattivamente l'adempimento degli obblighi nei suoi confronti, nei casi previsti dalla legge, è detto:",
+   "a": [
+    "esecutorietà",
+    "inoppugnabilità",
+    "tipicità",
+    "discrezionalità"
+   ],
+   "c": 0,
+   "e": "Art. 21-ter L. 241/1990."
+  },
+  {
+   "id": "q095",
+   "t": "amm",
+   "q": "Un provvedimento non più impugnabile perché sono scaduti i termini di ricorso si dice:",
+   "a": [
+    "inoppugnabile",
+    "nullo",
+    "revocato",
+    "inesistente"
+   ],
+   "c": 0,
+   "e": "Resta salvo il potere di autotutela della PA."
+  },
+  {
+   "id": "q096",
+   "t": "amm",
+   "q": "La revoca del provvedimento amministrativo (art. 21-quinquies) è disposta per:",
+   "a": [
+    "sopravvenuti motivi di pubblico interesse, mutamento della situazione di fatto o nuova valutazione dell'interesse pubblico originario",
+    "vizi di legittimità presenti fin dall'origine",
+    "richiesta di un controinteressato",
+    "ordine del giudice ordinario"
+   ],
+   "c": 0,
+   "e": "Se la revoca causa un pregiudizio, la PA deve corrispondere un indennizzo."
+  },
+  {
+   "id": "q097",
+   "t": "amm",
+   "q": "La revoca produce effetti:",
+   "a": [
+    "ex nunc, cioè da quel momento in poi",
+    "ex tunc, cioè retroattivamente",
+    "solo per il passato",
+    "nessun effetto finché il privato non la accetta"
+   ],
+   "c": 0,
+   "e": "L'annullamento d'ufficio, invece, opera di regola ex tunc."
+  },
+  {
+   "id": "q098",
+   "t": "amm",
+   "q": "Ai sensi dell'art. 21-septies L. 241/1990 è nullo il provvedimento:",
+   "a": [
+    "privo degli elementi essenziali, viziato da difetto assoluto di attribuzione, adottato in violazione o elusione del giudicato o negli altri casi di legge",
+    "viziato da eccesso di potere",
+    "viziato da incompetenza relativa",
+    "privo di motivazione sufficiente"
+   ],
+   "c": 0,
+   "e": "Eccesso di potere, incompetenza e violazione di legge comportano invece l'annullabilità."
+  },
+  {
+   "id": "q099",
+   "t": "amm",
+   "q": "Non è annullabile il provvedimento adottato in violazione di norme sul procedimento o sulla forma quando:",
+   "a": [
+    "per la natura vincolata, è palese che il contenuto non avrebbe potuto essere diverso",
+    "è stato firmato dal dirigente",
+    "è stato pubblicato all'albo",
+    "il privato non ha fatto ricorso entro 10 giorni"
+   ],
+   "c": 0,
+   "e": "Art. 21-octies, c. 2, L. 241/1990."
+  },
+  {
+   "id": "q100",
+   "t": "amm",
+   "q": "Quale delle seguenti è una figura sintomatica dell'eccesso di potere?",
+   "a": [
+    "Sviamento di potere",
+    "Incompetenza assoluta",
+    "Prescrizione",
+    "Mancanza della firma"
+   ],
+   "c": 0,
+   "e": "Altre figure: travisamento dei fatti, difetto di istruttoria, illogicità, contraddittorietà, disparità di trattamento."
+  },
+  {
+   "id": "q101",
+   "t": "amm",
+   "q": "L'annullamento d'ufficio di un provvedimento illegittimo produce di regola effetti:",
+   "a": [
+    "ex tunc (retroattivi)",
+    "ex nunc",
+    "solo per il futuro",
+    "solo verso i terzi"
+   ],
+   "c": 0,
+   "e": "Elimina l'atto fin dall'origine."
+  },
+  {
+   "id": "q102",
+   "t": "amm",
+   "q": "Quale tra questi è un elemento accidentale del provvedimento amministrativo?",
+   "a": [
+    "Il termine",
+    "Il soggetto",
+    "La forma",
+    "L'oggetto"
+   ],
+   "c": 0,
+   "e": "Gli elementi accidentali sono termine, condizione e onere (modus)."
+  },
+  {
+   "id": "q103",
+   "t": "amm",
+   "q": "Il provvedimento che rimuove un limite all'esercizio di un diritto già esistente in capo al privato è:",
+   "a": [
+    "l'autorizzazione",
+    "la concessione",
+    "l'espropriazione",
+    "la sanzione"
+   ],
+   "c": 0,
+   "e": "La concessione attribuisce invece diritti nuovi."
+  },
+  {
+   "id": "q104",
+   "t": "amm",
+   "q": "Il provvedimento che conferisce al privato diritti o facoltà che prima non aveva è:",
+   "a": [
+    "la concessione",
+    "l'autorizzazione",
+    "la certificazione",
+    "l'ordinanza"
+   ],
+   "c": 0,
+   "e": "Un esempio è la concessione d'uso di un bene demaniale."
+  },
+  {
+   "id": "q105",
+   "t": "amm",
+   "q": "Il diritto di accesso ai documenti amministrativi (art. 22 L. 241/1990) spetta a chi ha:",
+   "a": [
+    "un interesse diretto, concreto e attuale, corrispondente a una situazione giuridicamente tutelata e collegata al documento",
+    "una semplice curiosità",
+    "la cittadinanza italiana",
+    "la residenza nel comune"
+   ],
+   "c": 0,
+   "e": "Non sono ammesse istanze preordinate a un controllo generalizzato dell'operato della PA."
+  },
+  {
+   "id": "q106",
+   "t": "amm",
+   "q": "Nel diritto di accesso documentale, l'esame dei documenti:",
+   "a": [
+    "è gratuito; il rilascio di copia è subordinato al rimborso del costo di riproduzione",
+    "costa sempre 10 €",
+    "è a pagamento, mentre la copia è gratuita",
+    "è sempre vietato"
+   ],
+   "c": 0,
+   "e": "Art. 25, c. 1, L. 241/1990."
+  },
+  {
+   "id": "q107",
+   "t": "amm",
+   "q": "I controinteressati a una richiesta di accesso documentale possono presentare motivata opposizione entro:",
+   "a": [
+    "5 giorni",
+    "10 giorni",
+    "15 giorni",
+    "30 giorni"
+   ],
+   "c": 1,
+   "e": "Art. 3 D.P.R. 184/2006."
+  },
+  {
+   "id": "q108",
+   "t": "amm",
+   "q": "Contro il diniego espresso o tacito di accesso ai documenti si può ricorrere al TAR entro:",
+   "a": [
+    "30 giorni",
+    "60 giorni",
+    "90 giorni",
+    "120 giorni"
+   ],
+   "c": 0,
+   "e": "Art. 116 c.p.a. In alternativa ci si può rivolgere al difensore civico o alla Commissione per l'accesso."
+  },
+  {
+   "id": "q109",
+   "t": "amm",
+   "q": "Il ricorso gerarchico va proposto entro:",
+   "a": [
+    "30 giorni",
+    "60 giorni",
+    "90 giorni",
+    "120 giorni"
+   ],
+   "c": 0,
+   "e": "D.P.R. 1199/1971. Decorsi 90 giorni senza decisione, il ricorso si intende respinto."
+  },
+  {
+   "id": "q110",
+   "t": "amm",
+   "q": "Il ricorso straordinario al Presidente della Repubblica è alternativo:",
+   "a": [
+    "al ricorso giurisdizionale al TAR",
+    "al ricorso gerarchico",
+    "al ricorso in opposizione",
+    "a nessun altro rimedio"
+   ],
+   "c": 0,
+   "e": "Scelta una via, non si può percorrere l'altra (principio di alternatività)."
+  },
+  {
+   "id": "q111",
+   "t": "amm",
+   "q": "Le sentenze del TAR si appellano davanti:",
+   "a": [
+    "al Consiglio di Stato",
+    "alla Corte di cassazione",
+    "alla Corte costituzionale",
+    "alla Corte d'appello"
+   ],
+   "c": 0,
+   "e": "In Sicilia l'appello va al Consiglio di giustizia amministrativa per la Regione siciliana."
+  },
+  {
+   "id": "q112",
+   "t": "amm",
+   "q": "Il Codice del processo amministrativo è il:",
+   "a": [
+    "D.Lgs. 104/2010",
+    "D.Lgs. 165/2001",
+    "D.Lgs. 50/2016",
+    "D.Lgs. 33/2013"
+   ],
+   "c": 0,
+   "e": "D.Lgs. 2 luglio 2010, n. 104."
+  },
+  {
+   "id": "q113",
+   "t": "amm",
+   "q": "Le controversie relative alle procedure concorsuali per l'assunzione dei dipendenti pubblici sono devolute:",
+   "a": [
+    "al giudice amministrativo",
+    "al giudice ordinario del lavoro",
+    "alla Corte dei conti",
+    "al giudice di pace"
+   ],
+   "c": 0,
+   "e": "Art. 63, c. 4, D.Lgs. 165/2001. Le controversie sul rapporto di lavoro vanno invece al giudice ordinario."
+  },
+  {
+   "id": "q114",
+   "t": "amm",
+   "q": "La dichiarazione con cui il cittadino attesta stati, qualità personali e fatti elencati dalla legge (nascita, residenza, titolo di studio…) è:",
+   "a": [
+    "la dichiarazione sostitutiva di certificazione (art. 46 D.P.R. 445/2000)",
+    "la dichiarazione sostitutiva dell'atto di notorietà (art. 47)",
+    "un atto pubblico",
+    "un certificato anagrafico"
+   ],
+   "c": 0,
+   "e": "Per i fatti a diretta conoscenza dell'interessato non elencati nell'art. 46 si usa l'art. 47."
+  },
+  {
+   "id": "q115",
+   "t": "amm",
+   "q": "Stati, qualità personali e fatti a diretta conoscenza dell'interessato, non compresi nell'elenco dell'art. 46, si attestano con:",
+   "a": [
+    "la dichiarazione sostitutiva dell'atto di notorietà",
+    "la dichiarazione sostitutiva di certificazione",
+    "il certificato del Comune",
+    "un'autocertificazione orale"
+   ],
+   "c": 0,
+   "e": "Art. 47 D.P.R. 445/2000."
+  },
+  {
+   "id": "q116",
+   "t": "amm",
+   "q": "Le istanze e le dichiarazioni sostitutive da presentare alla PA non richiedono autenticazione della firma se:",
+   "a": [
+    "sono sottoscritte davanti al dipendente addetto oppure presentate con copia non autenticata di un documento d'identità",
+    "sono firmate davanti a un notaio",
+    "sono inviate per raccomandata",
+    "sono vistate dal sindaco"
+   ],
+   "c": 0,
+   "e": "Art. 38 D.P.R. 445/2000."
+  },
+  {
+   "id": "q117",
+   "t": "amm",
+   "q": "I certificati rilasciati dalla PA su stati, qualità personali e fatti sono validi e utilizzabili:",
+   "a": [
+    "solo nei rapporti tra privati",
+    "solo verso le pubbliche amministrazioni",
+    "verso chiunque",
+    "mai"
+   ],
+   "c": 0,
+   "e": "Art. 40 D.P.R. 445/2000, dopo la L. 183/2011. Con la PA si usano le dichiarazioni sostitutive e l'acquisizione d'ufficio."
+  },
+  {
+   "id": "q118",
+   "t": "amm",
+   "q": "Salvo i dati che non cambiano, i certificati hanno validità di:",
+   "a": [
+    "3 mesi",
+    "6 mesi",
+    "12 mesi",
+    "durata illimitata"
+   ],
+   "c": 1,
+   "e": "Art. 41 D.P.R. 445/2000."
+  },
+  {
+   "id": "q119",
+   "t": "amm",
+   "q": "Il numero di protocollo informatico:",
+   "a": [
+    "è progressivo, di almeno sette cifre numeriche, e si rinnova ogni anno solare",
+    "è progressivo e non si rinnova mai",
+    "si rinnova ogni mese",
+    "è un codice alfanumerico di 5 caratteri"
+   ],
+   "c": 0,
+   "e": "Art. 57 D.P.R. 445/2000."
+  },
+  {
+   "id": "q120",
+   "t": "amm",
+   "q": "La firma digitale è un particolare tipo di:",
+   "a": [
+    "firma elettronica qualificata basata su una coppia di chiavi crittografiche, una privata e una pubblica",
+    "firma autografa scansionata",
+    "firma elettronica semplice",
+    "password personale"
+   ],
+   "c": 0,
+   "e": "CAD, D.Lgs. 82/2005."
+  },
+  {
+   "id": "q121",
+   "t": "amm",
+   "q": "L'acronimo SPID indica:",
+   "a": [
+    "il Sistema pubblico di identità digitale",
+    "il Servizio postale integrato digitale",
+    "lo Sportello pubblico informatico del dipendente",
+    "il Sistema protocollo interno documenti"
+   ],
+   "c": 0,
+   "e": "Con CIE e CNS consente l'accesso ai servizi online della PA."
+  },
+  {
+   "id": "q122",
+   "t": "amm",
+   "q": "La posta elettronica certificata (PEC) ha valore legale equiparato a:",
+   "a": [
+    "una raccomandata con ricevuta di ritorno",
+    "la posta ordinaria",
+    "un telegramma",
+    "un fax"
+   ],
+   "c": 0,
+   "e": "Attesta l'invio e la consegna del messaggio."
+  },
+  {
+   "id": "q123",
+   "t": "amm",
+   "q": "L'ente che coordina l'attuazione dell'agenda digitale ed emana le linee guida del CAD è:",
+   "a": [
+    "AgID",
+    "ANAC",
+    "AGENAS",
+    "ARAN"
+   ],
+   "c": 0,
+   "e": "Agenzia per l'Italia digitale."
+  },
+  {
+   "id": "q124",
+   "t": "amm",
+   "q": "Quali principi aprono il Codice dei contratti pubblici (D.Lgs. 36/2023)?",
+   "a": [
+    "Risultato, fiducia, accesso al mercato",
+    "Economicità, efficacia, efficienza",
+    "Trasparenza, pubblicità, rotazione",
+    "Legalità, imparzialità, buon andamento"
+   ],
+   "c": 0,
+   "e": "Artt. 1, 2 e 3 del D.Lgs. 36/2023."
+  },
+  {
+   "id": "q125",
+   "t": "amm",
+   "q": "Nel Codice dei contratti 36/2023, l'acronimo RUP indica il:",
+   "a": [
+    "Responsabile unico del progetto",
+    "Responsabile unico del procedimento",
+    "Registro unico pubblico",
+    "Revisore unico di progetto"
+   ],
+   "c": 0,
+   "e": "Nel D.Lgs. 50/2016 era il «responsabile unico del procedimento»."
+  },
+  {
+   "id": "q126",
+   "t": "amm",
+   "q": "Secondo il D.Lgs. 36/2023, l'affidamento diretto di servizi e forniture è consentito per importi inferiori a:",
+   "a": [
+    "40.000 €",
+    "140.000 €",
+    "150.000 €",
+    "221.000 €"
+   ],
+   "c": 1,
+   "e": "Per i lavori il limite è 150.000 € (art. 50)."
+  },
+  {
+   "id": "q127",
+   "t": "amm",
+   "q": "I criteri di aggiudicazione degli appalti pubblici sono:",
+   "a": [
+    "l'offerta economicamente più vantaggiosa (miglior rapporto qualità/prezzo) e il minor prezzo",
+    "il sorteggio e l'anzianità dell'impresa",
+    "solo il minor prezzo",
+    "la sola scelta discrezionale del RUP"
+   ],
+   "c": 0,
+   "e": "L'offerta economicamente più vantaggiosa è obbligatoria, ad esempio, per la ristorazione ospedaliera e i servizi ad alta intensità di manodopera."
+  },
+  {
+   "id": "q128",
+   "t": "amm",
+   "q": "Il CIG (codice identificativo di gara) è rilasciato da:",
+   "a": [
+    "ANAC",
+    "AgID",
+    "Consip",
+    "Corte dei conti"
+   ],
+   "c": 0,
+   "e": "Serve anche per la tracciabilità dei flussi finanziari (L. 136/2010)."
+  },
+  {
+   "id": "q129",
+   "t": "amm",
+   "q": "In Campania, il soggetto aggregatore per gli acquisti della sanità è:",
+   "a": [
+    "So.Re.Sa.",
+    "Consip",
+    "ANAC",
+    "Invitalia"
+   ],
+   "c": 0,
+   "e": "Società regionale per la sanità."
+  },
+  {
+   "id": "q130",
+   "t": "amm",
+   "q": "Il MePA (mercato elettronico della pubblica amministrazione) è gestito da:",
+   "a": [
+    "Consip",
+    "ANAC",
+    "AgID",
+    "Corte dei conti"
+   ],
+   "c": 0,
+   "e": "Consip è la centrale di committenza nazionale."
+  },
+  {
+   "id": "q131",
+   "t": "amm",
+   "q": "L'istituto che consente a un operatore economico di usare i requisiti di un altro soggetto per partecipare a una gara è:",
+   "a": [
+    "l'avvalimento",
+    "il subappalto",
+    "la proroga",
+    "la revisione prezzi"
+   ],
+   "c": 0,
+   "e": "Con il subappalto, invece, si affida a terzi l'esecuzione di parte delle prestazioni."
+  },
+  {
+   "id": "q132",
+   "t": "pa",
+   "q": "Ai sensi dell'art. 4 D.Lgs. 165/2001, ai dirigenti spetta:",
+   "a": [
+    "l'adozione degli atti e provvedimenti amministrativi e la gestione finanziaria, tecnica e amministrativa",
+    "la funzione di indirizzo politico-amministrativo",
+    "l'approvazione delle leggi regionali",
+    "la nomina del direttore generale"
+   ],
+   "c": 0,
+   "e": "Agli organi di governo spettano invece l'indirizzo politico-amministrativo e la verifica dei risultati."
+  },
+  {
+   "id": "q133",
+   "t": "pa",
+   "q": "Nella contrattazione collettiva nazionale le pubbliche amministrazioni sono rappresentate da:",
+   "a": [
+    "ARAN",
+    "ANAC",
+    "CNEL",
+    "INPS"
+   ],
+   "c": 0,
+   "e": "Agenzia per la rappresentanza negoziale delle pubbliche amministrazioni."
+  },
+  {
+   "id": "q134",
+   "t": "pa",
+   "q": "Le controversie sul rapporto di lavoro dei dipendenti pubblici «privatizzati» sono di competenza:",
+   "a": [
+    "del giudice ordinario in funzione di giudice del lavoro",
+    "del TAR",
+    "della Corte dei conti",
+    "del Consiglio di Stato"
+   ],
+   "c": 0,
+   "e": "Art. 63 D.Lgs. 165/2001; restano al giudice amministrativo le procedure concorsuali."
+  },
+  {
+   "id": "q135",
+   "t": "pa",
+   "q": "Quale categoria resta in regime di diritto pubblico (art. 3 D.Lgs. 165/2001)?",
+   "a": [
+    "I magistrati",
+    "Gli assistenti amministrativi delle ASL",
+    "Gli infermieri",
+    "I dipendenti comunali"
+   ],
+   "c": 0,
+   "e": "Anche avvocati dello Stato, militari, Forze di polizia, diplomatici, prefetti e professori universitari."
+  },
+  {
+   "id": "q136",
+   "t": "pa",
+   "q": "Nel sistema di classificazione del CCNL Comparto Sanità, l'assistente amministrativo rientra nell'area:",
+   "a": [
+    "degli assistenti",
+    "degli operatori",
+    "dei professionisti della salute e dei funzionari",
+    "del personale di supporto"
+   ],
+   "c": 0,
+   "e": "Corrisponde alla ex categoria C (CCNL 2019-2021)."
+  },
+  {
+   "id": "q137",
+   "t": "pa",
+   "q": "L'orario di lavoro ordinario nel Comparto Sanità è di:",
+   "a": [
+    "30 ore settimanali",
+    "35 ore settimanali",
+    "36 ore settimanali",
+    "40 ore settimanali"
+   ],
+   "c": 2,
+   "e": "Previsto dal CCNL."
+  },
+  {
+   "id": "q138",
+   "t": "pa",
+   "q": "Il dipendente pubblico può svolgere incarichi retribuiti extra-istituzionali:",
+   "a": [
+    "solo se conferiti o previamente autorizzati dalla propria amministrazione",
+    "liberamente",
+    "mai, in nessun caso",
+    "solo nei fine settimana"
+   ],
+   "c": 0,
+   "e": "Art. 53 D.Lgs. 165/2001."
+  },
+  {
+   "id": "q139",
+   "t": "pa",
+   "q": "Il divieto di «pantouflage» impedisce a chi ha esercitato poteri autoritativi o negoziali di lavorare presso i privati destinatari di tali poteri per:",
+   "a": [
+    "3 anni dalla cessazione del rapporto",
+    "1 anno",
+    "5 anni",
+    "10 anni"
+   ],
+   "c": 0,
+   "e": "Art. 53, c. 16-ter, D.Lgs. 165/2001."
+  },
+  {
+   "id": "q140",
+   "t": "pa",
+   "q": "Per le infrazioni punibili con il rimprovero verbale, il procedimento disciplinare è di competenza:",
+   "a": [
+    "del responsabile della struttura presso cui presta servizio il dipendente",
+    "dell'Ufficio per i procedimenti disciplinari",
+    "del Ministro della salute",
+    "del TAR"
+   ],
+   "c": 0,
+   "e": "Per le infrazioni più gravi è competente l'UPD (art. 55-bis)."
+  },
+  {
+   "id": "q141",
+   "t": "pa",
+   "q": "L'Ufficio per i procedimenti disciplinari contesta l'addebito al dipendente:",
+   "a": [
+    "immediatamente e comunque entro 30 giorni da quando ha avuto notizia del fatto",
+    "entro 1 anno",
+    "entro 5 giorni",
+    "entro 90 giorni"
+   ],
+   "c": 0,
+   "e": "Art. 55-bis, c. 4, D.Lgs. 165/2001."
+  },
+  {
+   "id": "q142",
+   "t": "pa",
+   "q": "Il procedimento disciplinare si conclude entro:",
+   "a": [
+    "60 giorni dalla contestazione",
+    "90 giorni dalla contestazione",
+    "120 giorni dalla contestazione",
+    "180 giorni dalla contestazione"
+   ],
+   "c": 2,
+   "e": "Art. 55-bis D.Lgs. 165/2001."
+  },
+  {
+   "id": "q143",
+   "t": "pa",
+   "q": "Nel procedimento disciplinare, la convocazione del dipendente per la difesa va fatta con un preavviso di almeno:",
+   "a": [
+    "5 giorni",
+    "10 giorni",
+    "20 giorni",
+    "30 giorni"
+   ],
+   "c": 2,
+   "e": "Il dipendente può farsi assistere da un procuratore o da un rappresentante sindacale."
+  },
+  {
+   "id": "q144",
+   "t": "pa",
+   "q": "In caso di falsa attestazione della presenza in servizio accertata in flagranza, il dipendente è sospeso cautelativamente senza stipendio:",
+   "a": [
+    "entro 48 ore",
+    "entro 30 giorni",
+    "solo dopo la sentenza penale definitiva",
+    "mai"
+   ],
+   "c": 0,
+   "e": "Art. 55-quater D.Lgs. 165/2001; segue il licenziamento disciplinare."
+  },
+  {
+   "id": "q145",
+   "t": "pa",
+   "q": "La responsabilità amministrativo-contabile (danno erariale) dei dipendenti pubblici è giudicata da:",
+   "a": [
+    "la Corte dei conti",
+    "il giudice di pace",
+    "il TAR",
+    "l'UPD"
+   ],
+   "c": 0,
+   "e": "È limitata ai fatti commessi con dolo o colpa grave."
+  },
+  {
+   "id": "q146",
+   "t": "pa",
+   "q": "Il diritto al risarcimento del danno erariale si prescrive in:",
+   "a": [
+    "2 anni",
+    "5 anni",
+    "10 anni",
+    "20 anni"
+   ],
+   "c": 1,
+   "e": "Decorre dal fatto dannoso o, in caso di occultamento doloso, dalla sua scoperta."
+  },
+  {
+   "id": "q147",
+   "t": "pa",
+   "q": "Ai sensi dell'art. 357 c.p., è pubblico ufficiale:",
+   "a": [
+    "chi esercita una pubblica funzione legislativa, giudiziaria o amministrativa",
+    "chiunque lavori per un'impresa",
+    "solo il magistrato",
+    "solo chi ha vinto un concorso"
+   ],
+   "c": 0,
+   "e": "L'incaricato di pubblico servizio (art. 358) presta un servizio pubblico senza i poteri tipici della funzione."
+  },
+  {
+   "id": "q148",
+   "t": "pa",
+   "q": "Il pubblico ufficiale che si appropria di denaro altrui di cui ha il possesso per ragione del suo ufficio commette:",
+   "a": [
+    "peculato",
+    "concussione",
+    "corruzione",
+    "truffa"
+   ],
+   "c": 0,
+   "e": "Art. 314 c.p."
+  },
+  {
+   "id": "q149",
+   "t": "pa",
+   "q": "Il pubblico ufficiale che, abusando della sua qualità o dei suoi poteri, costringe taluno a dare o promettere indebitamente denaro commette:",
+   "a": [
+    "concussione",
+    "peculato",
+    "corruzione impropria",
+    "induzione indebita"
+   ],
+   "c": 0,
+   "e": "Art. 317 c.p. Se il privato è solo «indotto» e non costretto, si ha l'induzione indebita (art. 319-quater)."
+  },
+  {
+   "id": "q150",
+   "t": "pa",
+   "q": "Il reato di abuso d'ufficio (art. 323 c.p.):",
+   "a": [
+    "è stato abrogato dalla L. 114/2024",
+    "è stato introdotto nel 2024",
+    "è punito con l'ergastolo",
+    "riguarda solo i privati"
+   ],
+   "c": 0,
+   "e": "Abrogazione disposta dalla L. 9 agosto 2024, n. 114."
+  },
+  {
+   "id": "q151",
+   "t": "pa",
+   "q": "Secondo il Codice di comportamento, il dipendente può accettare regali d'uso di modico valore, cioè di valore non superiore a:",
+   "a": [
+    "50 €",
+    "100 €",
+    "150 €",
+    "300 €"
+   ],
+   "c": 2,
+   "e": "Art. 4 D.P.R. 62/2013; i codici delle singole amministrazioni possono prevedere limiti inferiori."
+  },
+  {
+   "id": "q152",
+   "t": "pa",
+   "q": "Il D.P.R. 81/2023 ha modificato il Codice di comportamento, introducendo tra l'altro regole su:",
+   "a": [
+    "l'utilizzo delle tecnologie informatiche e dei social media",
+    "la durata delle ferie",
+    "l'importo degli stipendi",
+    "le procedure di gara"
+   ],
+   "c": 0,
+   "e": "Ha aggiornato il D.P.R. 62/2013."
+  },
+  {
+   "id": "q153",
+   "t": "pa",
+   "q": "Tra i compiti dell'ANAC rientra:",
+   "a": [
+    "adottare il Piano nazionale anticorruzione (PNA)",
+    "nominare i direttori generali delle ASL",
+    "giudicare i reati di corruzione",
+    "approvare il bilancio dello Stato"
+   ],
+   "c": 0,
+   "e": "Vigila anche su trasparenza e contratti pubblici."
+  },
+  {
+   "id": "q154",
+   "t": "pa",
+   "q": "In ogni amministrazione, la prevenzione della corruzione è affidata a:",
+   "a": [
+    "il Responsabile della prevenzione della corruzione e della trasparenza (RPCT)",
+    "il DPO",
+    "il collegio sindacale",
+    "l'URP"
+   ],
+   "c": 0,
+   "e": "L. 190/2012."
+  },
+  {
+   "id": "q155",
+   "t": "pa",
+   "q": "Quale misura di prevenzione della corruzione prevede l'avvicendamento del personale nelle aree a più alto rischio?",
+   "a": [
+    "La rotazione",
+    "Il pantouflage",
+    "Il whistleblowing",
+    "L'accesso civico"
+   ],
+   "c": 0,
+   "e": "È prevista dalla L. 190/2012 e dal PNA."
+  },
+  {
+   "id": "q156",
+   "t": "pa",
+   "q": "Il D.Lgs. 39/2013 disciplina:",
+   "a": [
+    "l'inconferibilità e l'incompatibilità degli incarichi presso le PA",
+    "il procedimento amministrativo",
+    "la privacy",
+    "la sicurezza sul lavoro"
+   ],
+   "c": 0,
+   "e": "È un decreto attuativo della L. 190/2012."
+  },
+  {
+   "id": "q157",
+   "t": "pa",
+   "q": "La tutela di chi segnala illeciti appresi nel contesto lavorativo (whistleblowing) è oggi disciplinata dal:",
+   "a": [
+    "D.Lgs. 24/2023",
+    "D.Lgs. 81/2008",
+    "D.P.R. 62/2013",
+    "D.Lgs. 196/2003"
+   ],
+   "c": 0,
+   "e": "Prevede canali interni, il canale esterno ANAC e il divieto di ritorsioni."
+  },
+  {
+   "id": "q158",
+   "t": "pa",
+   "q": "I dati soggetti a pubblicazione obbligatoria sono pubblicati sul sito dell'ente nella sezione:",
+   "a": [
+    "«Amministrazione trasparente»",
+    "«Albo pretorio»",
+    "«Area riservata»",
+    "«Contatti»"
+   ],
+   "c": 0,
+   "e": "D.Lgs. 33/2013."
+  },
+  {
+   "id": "q159",
+   "t": "pa",
+   "q": "Di regola, i dati pubblicati in «Amministrazione trasparente» restano online per:",
+   "a": [
+    "1 anno",
+    "3 anni",
+    "5 anni",
+    "10 anni"
+   ],
+   "c": 2,
+   "e": "A decorrere dal 1° gennaio dell'anno successivo a quello dell'obbligo di pubblicazione."
+  },
+  {
+   "id": "q160",
+   "t": "pa",
+   "q": "L'accesso civico «semplice» riguarda:",
+   "a": [
+    "documenti, informazioni o dati soggetti a pubblicazione obbligatoria che l'amministrazione non ha pubblicato",
+    "qualsiasi documento, con motivazione",
+    "solo i propri dati sanitari",
+    "solo gli atti di gara"
+   ],
+   "c": 0,
+   "e": "Art. 5, c. 1, D.Lgs. 33/2013."
+  },
+  {
+   "id": "q161",
+   "t": "pa",
+   "q": "In caso di diniego dell'accesso civico generalizzato, il richiedente può presentare domanda di riesame a:",
+   "a": [
+    "il RPCT",
+    "il direttore generale",
+    "il Garante della privacy",
+    "il prefetto"
+   ],
+   "c": 0,
+   "e": "Il RPCT decide entro 20 giorni. Poi resta possibile il ricorso al TAR."
+  },
+  {
+   "id": "q162",
+   "t": "pa",
+   "q": "Quale tra questi è un limite di interesse privato all'accesso civico generalizzato?",
+   "a": [
+    "La protezione dei dati personali",
+    "La sicurezza nazionale",
+    "Le relazioni internazionali",
+    "La politica monetaria"
+   ],
+   "c": 0,
+   "e": "Art. 5-bis D.Lgs. 33/2013; gli altri sono limiti di interesse pubblico."
+  },
+  {
+   "id": "q163",
+   "t": "pa",
+   "q": "Il principio GDPR per cui i dati devono essere adeguati, pertinenti e limitati a quanto necessario si chiama:",
+   "a": [
+    "minimizzazione",
+    "portabilità",
+    "accountability",
+    "pseudonimizzazione"
+   ],
+   "c": 0,
+   "e": "Art. 5, par. 1, lett. c) GDPR."
+  },
+  {
+   "id": "q164",
+   "t": "pa",
+   "q": "Il principio di responsabilizzazione (accountability) impone al titolare del trattamento:",
+   "a": [
+    "di rispettare i principi del GDPR e di essere in grado di dimostrarlo",
+    "di chiedere sempre il consenso",
+    "di nominare un avvocato",
+    "di pubblicare tutti i dati trattati"
+   ],
+   "c": 0,
+   "e": "Art. 5, par. 2, GDPR."
+  },
+  {
+   "id": "q165",
+   "t": "pa",
+   "q": "In caso di violazione dei dati personali (data breach), il titolare la notifica al Garante:",
+   "a": [
+    "entro 24 ore",
+    "entro 48 ore",
+    "entro 72 ore",
+    "entro 7 giorni"
+   ],
+   "c": 2,
+   "e": "Art. 33 GDPR. Se il rischio per gli interessati è elevato, va informato anche l'interessato (art. 34)."
+  },
+  {
+   "id": "q166",
+   "t": "pa",
+   "q": "Nel GDPR, i dati relativi alla salute rientrano tra:",
+   "a": [
+    "le categorie particolari di dati personali",
+    "i dati pubblici",
+    "i dati anonimi",
+    "i dati giudiziari"
+   ],
+   "c": 0,
+   "e": "Art. 9 GDPR."
+  },
+  {
+   "id": "q167",
+   "t": "pa",
+   "q": "Il soggetto che determina le finalità e i mezzi del trattamento dei dati personali è il:",
+   "a": [
+    "titolare",
+    "responsabile del trattamento",
+    "DPO",
+    "interessato"
+   ],
+   "c": 0,
+   "e": "Il responsabile del trattamento tratta i dati per conto del titolare (art. 28)."
+  },
+  {
+   "id": "q168",
+   "t": "pa",
+   "q": "Il titolare deve rispondere alle richieste dell'interessato che esercita i propri diritti entro:",
+   "a": [
+    "10 giorni",
+    "1 mese, prorogabile di 2 mesi nei casi complessi",
+    "6 mesi",
+    "1 anno"
+   ],
+   "c": 1,
+   "e": "Art. 12 GDPR."
+  },
+  {
+   "id": "q169",
+   "t": "pa",
+   "q": "Il Garante per la protezione dei dati personali è composto da:",
+   "a": [
+    "4 componenti eletti dal Parlamento, con mandato di 7 anni non rinnovabile",
+    "5 componenti nominati dal Governo",
+    "3 magistrati",
+    "9 membri eletti dalle Regioni"
+   ],
+   "c": 0,
+   "e": "Art. 153 D.Lgs. 196/2003."
+  },
+  {
+   "id": "q170",
+   "t": "pa",
+   "q": "Il Codice privacy (D.Lgs. 196/2003) è stato adeguato al GDPR con il:",
+   "a": [
+    "D.Lgs. 101/2018",
+    "D.Lgs. 33/2013",
+    "D.Lgs. 82/2005",
+    "L. 190/2012"
+   ],
+   "c": 0,
+   "e": "Il D.Lgs. 101/2018 è in vigore dal 19 settembre 2018."
+  },
+  {
+   "id": "q171",
+   "t": "pa",
+   "q": "Il CUG presente nelle amministrazioni pubbliche è:",
+   "a": [
+    "il Comitato unico di garanzia per le pari opportunità, la valorizzazione del benessere di chi lavora e contro le discriminazioni",
+    "il Collegio unico di gestione del bilancio",
+    "il Centro unico di gara",
+    "il Comitato unico di governo clinico"
+   ],
+   "c": 0,
+   "e": "Art. 57 D.Lgs. 165/2001."
+  },
+  {
+   "id": "q172",
+   "t": "pa",
+   "q": "Quale ufficio cura l'informazione all'utenza e raccoglie reclami e suggerimenti dei cittadini?",
+   "a": [
+    "L'URP (Ufficio relazioni con il pubblico)",
+    "L'UPD",
+    "L'RPCT",
+    "Il CUG"
+   ],
+   "c": 0,
+   "e": "Previsto dall'art. 11 D.Lgs. 165/2001."
+  },
+  {
+   "id": "q173",
+   "t": "pa",
+   "q": "Il lavoro agile (smart working) è disciplinato in via generale dalla:",
+   "a": [
+    "L. 81/2017",
+    "L. 300/1970",
+    "L. 104/1992",
+    "L. 68/1999"
+   ],
+   "c": 0,
+   "e": "Nelle PA è regolato anche dai CCNL e dal PIAO."
+  },
+  {
+   "id": "q174",
+   "t": "pa",
+   "q": "La L. 104/1992 riconosce al lavoratore che assiste un familiare con disabilità grave permessi retribuiti pari a:",
+   "a": [
+    "3 giorni al mese",
+    "1 giorno all'anno",
+    "10 giorni al mese",
+    "2 ore a settimana"
+   ],
+   "c": 0,
+   "e": "Art. 33, c. 3, L. 104/1992."
+  },
+  {
+   "id": "q175",
+   "t": "pa",
+   "q": "Le assunzioni obbligatorie delle persone con disabilità sono disciplinate dalla:",
+   "a": [
+    "L. 68/1999",
+    "L. 104/1992",
+    "L. 241/1990",
+    "L. 833/1978"
+   ],
+   "c": 0,
+   "e": "Norme per il diritto al lavoro dei disabili."
+  },
+  {
+   "id": "q176",
+   "t": "san",
+   "q": "Prima della L. 833/1978, l'assistenza sanitaria in Italia era basata su:",
+   "a": [
+    "un sistema mutualistico legato alla posizione lavorativa",
+    "un servizio universale gratuito",
+    "assicurazioni private obbligatorie per tutti",
+    "le aziende sanitarie regionali"
+   ],
+   "c": 0,
+   "e": "Esistevano enti mutualistici come l'INAM."
+  },
+  {
+   "id": "q177",
+   "t": "san",
+   "q": "La L. 833/1978 affidò la gestione dei servizi sanitari sul territorio alle:",
+   "a": [
+    "Unità sanitarie locali (USL)",
+    "Aziende ospedaliere",
+    "Prefetture",
+    "Casse mutue"
+   ],
+   "c": 0,
+   "e": "Con il D.Lgs. 502/1992 le USL sono diventate aziende (ASL)."
+  },
+  {
+   "id": "q178",
+   "t": "san",
+   "q": "Con il D.Lgs. 229/1999 (riforma ter), l'organizzazione e il funzionamento delle aziende sanitarie sono disciplinati:",
+   "a": [
+    "con atto aziendale di diritto privato",
+    "con legge statale",
+    "con decreto del Ministro della salute",
+    "con delibera del consiglio comunale"
+   ],
+   "c": 0,
+   "e": "L'atto aziendale è adottato dal direttore generale secondo i principi e criteri regionali."
+  },
+  {
+   "id": "q179",
+   "t": "san",
+   "q": "L'atto aziendale dell'ASL è adottato da:",
+   "a": [
+    "il direttore generale",
+    "la Regione",
+    "il Ministro della salute",
+    "il collegio sindacale"
+   ],
+   "c": 0,
+   "e": "Nel rispetto dei principi e criteri fissati dalla Regione."
+  },
+  {
+   "id": "q180",
+   "t": "san",
+   "q": "L'incarico di direttore generale di un'azienda sanitaria ha una durata:",
+   "a": [
+    "non inferiore a 3 e non superiore a 5 anni",
+    "di 1 anno rinnovabile",
+    "di 7 anni",
+    "a tempo indeterminato"
+   ],
+   "c": 0,
+   "e": "D.Lgs. 171/2016."
+  },
+  {
+   "id": "q181",
+   "t": "san",
+   "q": "I direttori generali delle aziende sanitarie sono nominati dalla Regione tra gli iscritti:",
+   "a": [
+    "nell'elenco nazionale degli idonei istituito presso il Ministero della salute",
+    "nell'albo dei medici",
+    "nelle liste elettorali",
+    "nel registro dei revisori legali"
+   ],
+   "c": 0,
+   "e": "D.Lgs. 171/2016."
+  },
+  {
+   "id": "q182",
+   "t": "san",
+   "q": "Il direttore amministrativo e il direttore sanitario dell'ASL sono nominati da:",
+   "a": [
+    "il direttore generale",
+    "il Presidente della Regione",
+    "il Ministro della salute",
+    "la conferenza dei sindaci"
+   ],
+   "c": 0,
+   "e": "Il DG li sceglie negli elenchi regionali degli idonei."
+  },
+  {
+   "id": "q183",
+   "t": "san",
+   "q": "Il direttore amministrativo di un'azienda sanitaria deve essere:",
+   "a": [
+    "laureato in discipline giuridiche o economiche, con almeno 5 anni di qualificata attività di direzione tecnica o amministrativa",
+    "un medico",
+    "un avvocato con 20 anni di esperienza",
+    "un dipendente regionale"
+   ],
+   "c": 0,
+   "e": "Art. 3, c. 7, D.Lgs. 502/1992."
+  },
+  {
+   "id": "q184",
+   "t": "san",
+   "q": "Il direttore sanitario di un'azienda sanitaria deve essere:",
+   "a": [
+    "un medico",
+    "un laureato in economia",
+    "un infermiere dirigente",
+    "un ingegnere"
+   ],
+   "c": 0,
+   "e": "Con almeno 5 anni di qualificata attività di direzione tecnico-sanitaria."
+  },
+  {
+   "id": "q185",
+   "t": "san",
+   "q": "Il collegio sindacale dell'azienda sanitaria è composto da:",
+   "a": [
+    "3 membri designati dal Presidente della Regione, dal Ministro dell'economia e delle finanze e dal Ministro della salute",
+    "5 membri eletti dai dipendenti",
+    "3 sindaci dei comuni del territorio",
+    "il direttore generale e due dirigenti"
+   ],
+   "c": 0,
+   "e": "Art. 3-ter D.Lgs. 502/1992; dura in carica 3 anni."
+  },
+  {
+   "id": "q186",
+   "t": "san",
+   "q": "Il collegio sindacale dell'azienda sanitaria:",
+   "a": [
+    "verifica l'amministrazione sotto il profilo economico, vigila sull'osservanza della legge e accerta la regolare tenuta della contabilità",
+    "nomina i primari",
+    "adotta l'atto aziendale",
+    "gestisce il pronto soccorso"
+   ],
+   "c": 0,
+   "e": "Riferisce periodicamente alla Regione."
+  },
+  {
+   "id": "q187",
+   "t": "san",
+   "q": "Di quale organo si avvale il direttore generale per il governo delle attività cliniche e la programmazione delle attività tecnico-sanitarie?",
+   "a": [
+    "Il collegio di direzione",
+    "Il collegio sindacale",
+    "La conferenza dei sindaci",
+    "L'URP"
+   ],
+   "c": 0,
+   "e": "Art. 17 D.Lgs. 502/1992."
+  },
+  {
+   "id": "q188",
+   "t": "san",
+   "q": "Di norma, il distretto sanitario deve avere una popolazione minima di:",
+   "a": [
+    "20.000 abitanti",
+    "60.000 abitanti",
+    "100.000 abitanti",
+    "250.000 abitanti"
+   ],
+   "c": 1,
+   "e": "Art. 3-quater D.Lgs. 502/1992, salvo diversa scelta regionale per le aree a bassa densità."
+  },
+  {
+   "id": "q189",
+   "t": "san",
+   "q": "Il distretto sanitario è:",
+   "a": [
+    "l'articolazione territoriale dell'ASL che garantisce l'assistenza primaria e l'integrazione sociosanitaria",
+    "un reparto ospedaliero",
+    "un ufficio della Regione",
+    "un organo di controllo contabile"
+   ],
+   "c": 0,
+   "e": "Opera con il Programma delle attività territoriali."
+  },
+  {
+   "id": "q190",
+   "t": "san",
+   "q": "Quale struttura dell'ASL garantisce la tutela della salute collettiva (igiene pubblica, sicurezza alimentare, prevenzione nei luoghi di lavoro, veterinaria)?",
+   "a": [
+    "Il dipartimento di prevenzione",
+    "Il distretto",
+    "Il presidio ospedaliero",
+    "Il collegio di direzione"
+   ],
+   "c": 0,
+   "e": "Art. 7-bis D.Lgs. 502/1992."
+  },
+  {
+   "id": "q191",
+   "t": "san",
+   "q": "Nelle aziende sanitarie, l'organizzazione dipartimentale è:",
+   "a": [
+    "il modello ordinario di gestione operativa di tutte le attività",
+    "un modello facoltativo e raro",
+    "vietata dalla legge",
+    "prevista solo per gli ospedali privati"
+   ],
+   "c": 0,
+   "e": "Art. 17-bis D.Lgs. 502/1992."
+  },
+  {
+   "id": "q192",
+   "t": "san",
+   "q": "In quali tre macrolivelli sono articolati i LEA?",
+   "a": [
+    "Prevenzione collettiva e sanità pubblica; assistenza distrettuale; assistenza ospedaliera",
+    "Medicina generale; specialistica; farmaceutica",
+    "Urgenza; emergenza; elezione",
+    "Pubblico; privato; convenzionato"
+   ],
+   "c": 0,
+   "e": "DPCM 12 gennaio 2017."
+  },
+  {
+   "id": "q193",
+   "t": "san",
+   "q": "I LEA sono le prestazioni che il SSN garantisce a tutti i cittadini:",
+   "a": [
+    "gratuitamente o con il pagamento di un ticket, con le risorse pubbliche",
+    "solo a pagamento",
+    "solo ai residenti con reddito basso",
+    "solo tramite assicurazione privata"
+   ],
+   "c": 0,
+   "e": "Sono finanziati dalla fiscalità generale."
+  },
+  {
+   "id": "q194",
+   "t": "san",
+   "q": "Per erogare prestazioni per conto del SSN, una struttura privata deve avere:",
+   "a": [
+    "autorizzazione, accreditamento istituzionale e accordi contrattuali",
+    "la sola iscrizione alla Camera di commercio",
+    "la sola autorizzazione comunale",
+    "nessun titolo specifico"
+   ],
+   "c": 0,
+   "e": "Sono le «tre A» (artt. 8-bis ss. D.Lgs. 502/1992)."
+  },
+  {
+   "id": "q195",
+   "t": "san",
+   "q": "Quale ente supporta tecnicamente le Regioni ed è sede dell'Osservatorio nazionale delle buone pratiche sulla sicurezza in sanità?",
+   "a": [
+    "AGENAS",
+    "AIFA",
+    "ISS",
+    "INAIL"
+   ],
+   "c": 0,
+   "e": "Agenzia nazionale per i servizi sanitari regionali (L. 24/2017)."
+  },
+  {
+   "id": "q196",
+   "t": "san",
+   "q": "L'organo tecnico-scientifico del Servizio sanitario nazionale è:",
+   "a": [
+    "l'Istituto superiore di sanità (ISS)",
+    "l'AIFA",
+    "l'ARAN",
+    "il CNEL"
+   ],
+   "c": 0,
+   "e": "L'ISS gestisce anche il Sistema nazionale linee guida."
+  },
+  {
+   "id": "q197",
+   "t": "san",
+   "q": "L'autorità nazionale competente per la regolazione dei farmaci in Italia è:",
+   "a": [
+    "AIFA",
+    "AGENAS",
+    "ANAC",
+    "EMA"
+   ],
+   "c": 0,
+   "e": "Agenzia italiana del farmaco. L'EMA è l'agenzia europea."
+  },
+  {
+   "id": "q198",
+   "t": "san",
+   "q": "Il riparto del Fondo sanitario nazionale tra le Regioni avviene previa intesa in sede di:",
+   "a": [
+    "Conferenza Stato-Regioni",
+    "Corte costituzionale",
+    "Consiglio di Stato",
+    "CNEL"
+   ],
+   "c": 0,
+   "e": "Il criterio è la quota capitaria pesata."
+  },
+  {
+   "id": "q199",
+   "t": "san",
+   "q": "In base al D.Lgs. 118/2011, gli enti del SSN adottano:",
+   "a": [
+    "la contabilità economico-patrimoniale",
+    "solo la contabilità finanziaria di cassa",
+    "nessuna contabilità",
+    "la contabilità delle imprese agricole"
+   ],
+   "c": 0,
+   "e": "Redigono il bilancio preventivo economico annuale e il bilancio d'esercizio."
+  },
+  {
+   "id": "q200",
+   "t": "san",
+   "q": "Sono esenti dal ticket per reddito ed età:",
+   "a": [
+    "i bambini sotto i 6 anni e gli adulti sopra i 65 anni con reddito familiare fino a 36.151,98 €",
+    "tutti i cittadini sopra i 50 anni",
+    "tutti i dipendenti pubblici",
+    "solo i residenti nei capoluoghi"
+   ],
+   "c": 0,
+   "e": "Esistono anche esenzioni per patologia cronica, malattia rara e invalidità."
+  },
+  {
+   "id": "q201",
+   "t": "san",
+   "q": "Il pediatra di libera scelta assiste i bambini:",
+   "a": [
+    "da 0 a 14 anni, con iscrizione obbligatoria fino ai 6 anni",
+    "fino ai 18 anni",
+    "fino ai 3 anni",
+    "fino ai 10 anni"
+   ],
+   "c": 0,
+   "e": "Dai 6 anni si può scegliere il medico di medicina generale."
+  },
+  {
+   "id": "q202",
+   "t": "san",
+   "q": "I medici di medicina generale hanno con il SSN un rapporto:",
+   "a": [
+    "convenzionale, regolato da Accordi collettivi nazionali (ACN)",
+    "di lavoro dipendente a tempo indeterminato",
+    "di consulenza occasionale",
+    "di volontariato"
+   ],
+   "c": 0,
+   "e": "Lo stesso vale per i pediatri di libera scelta."
+  },
+  {
+   "id": "q203",
+   "t": "san",
+   "q": "L'attività libero-professionale intramuraria (intramoenia) è:",
+   "a": [
+    "quella svolta dai medici dipendenti fuori dall'orario di servizio, negli spazi aziendali, con tariffa a carico del paziente",
+    "l'attività svolta durante l'orario di servizio",
+    "il lavoro straordinario retribuito dall'ASL",
+    "l'attività presso strutture private estere"
+   ],
+   "c": 0,
+   "e": "È detta anche ALPI."
+  },
+  {
+   "id": "q204",
+   "t": "san",
+   "q": "Il D.M. 70/2015 definisce:",
+   "a": [
+    "gli standard qualitativi, strutturali, tecnologici e quantitativi dell'assistenza ospedaliera",
+    "l'assistenza territoriale",
+    "i LEA",
+    "il codice di comportamento"
+   ],
+   "c": 0,
+   "e": "L'assistenza territoriale è disciplinata dal D.M. 77/2022."
+  },
+  {
+   "id": "q205",
+   "t": "san",
+   "q": "Secondo il D.M. 77/2022, lo standard indicativo è di un infermiere di famiglia e comunità ogni:",
+   "a": [
+    "1.000 abitanti",
+    "3.000 abitanti",
+    "10.000 abitanti",
+    "50.000 abitanti"
+   ],
+   "c": 1,
+   "e": "È uno degli standard dell'assistenza territoriale."
+  },
+  {
+   "id": "q206",
+   "t": "san",
+   "q": "Secondo il D.M. 77/2022, la Casa della Comunità hub è prevista ogni:",
+   "a": [
+    "5.000-10.000 abitanti",
+    "40.000-50.000 abitanti",
+    "200.000 abitanti",
+    "1 milione di abitanti"
+   ],
+   "c": 1,
+   "e": "È il luogo di accesso ai servizi sanitari e sociosanitari del territorio."
+  },
+  {
+   "id": "q207",
+   "t": "san",
+   "q": "Secondo il D.M. 77/2022, la Centrale operativa territoriale (COT):",
+   "a": [
+    "coordina la presa in carico del paziente e il raccordo tra servizi e setting assistenziali",
+    "gestisce le chiamate di emergenza 112",
+    "è il pronto soccorso del distretto",
+    "eroga i farmaci"
+   ],
+   "c": 0,
+   "e": "Ne è prevista una ogni 100.000 abitanti."
+  },
+  {
+   "id": "q208",
+   "t": "san",
+   "q": "L'Ospedale di Comunità è:",
+   "a": [
+    "una struttura di ricovero breve per pazienti con bisogni a bassa intensità clinica, a gestione prevalentemente infermieristica",
+    "un ospedale universitario",
+    "un DEA di II livello",
+    "un ambulatorio privato"
+   ],
+   "c": 0,
+   "e": "Standard del D.M. 77/2022: di norma 20 posti letto."
+  },
+  {
+   "id": "q209",
+   "t": "san",
+   "q": "Il numero 116117 è:",
+   "a": [
+    "il numero europeo armonizzato per le cure mediche non urgenti",
+    "il numero dell'emergenza sanitaria",
+    "il numero del CUP regionale",
+    "il numero antiviolenza"
+   ],
+   "c": 0,
+   "e": "Previsto dal D.M. 77/2022; per le emergenze si chiamano il 118 o il 112."
+  },
+  {
+   "id": "q210",
+   "t": "san",
+   "q": "Nel PNRR, gli investimenti per il Servizio sanitario nazionale sono contenuti nella:",
+   "a": [
+    "Missione 1",
+    "Missione 4",
+    "Missione 5",
+    "Missione 6"
+   ],
+   "c": 3,
+   "e": "Missione 6 – Salute: reti di prossimità e telemedicina; innovazione e digitalizzazione del SSN."
+  },
+  {
+   "id": "q211",
+   "t": "san",
+   "q": "Il Fascicolo sanitario elettronico (FSE) è:",
+   "a": [
+    "l'insieme dei dati e documenti digitali sanitari e sociosanitari relativi all'assistito",
+    "la cartella clinica cartacea dell'ospedale",
+    "il registro delle prenotazioni",
+    "il bilancio dell'ASL"
+   ],
+   "c": 0,
+   "e": "Istituito dall'art. 12 D.L. 179/2012."
+  },
+  {
+   "id": "q212",
+   "t": "san",
+   "q": "Secondo la L. 24/2017, la struttura sanitaria risponde verso il paziente a titolo di:",
+   "a": [
+    "responsabilità contrattuale (art. 1218 c.c.)",
+    "responsabilità extracontrattuale (art. 2043 c.c.)",
+    "nessuna responsabilità",
+    "sola responsabilità penale"
+   ],
+   "c": 0,
+   "e": "Il professionista dipendente risponde invece a titolo extracontrattuale, salvo obbligazione contrattuale diretta con il paziente."
+  },
+  {
+   "id": "q213",
+   "t": "san",
+   "q": "Le linee guida previste dalla L. 24/2017 sono pubblicate nel Sistema nazionale linee guida (SNLG) presso:",
+   "a": [
+    "l'Istituto superiore di sanità",
+    "l'AIFA",
+    "il Ministero dell'interno",
+    "l'ANAC"
+   ],
+   "c": 0,
+   "e": "Art. 5 L. 24/2017."
+  },
+  {
+   "id": "q214",
+   "t": "san",
+   "q": "L'azione di rivalsa della struttura sanitaria verso l'esercente la professione sanitaria è ammessa solo in caso di:",
+   "a": [
+    "dolo o colpa grave",
+    "colpa lieve",
+    "qualsiasi errore",
+    "condanna penale definitiva"
+   ],
+   "c": 0,
+   "e": "Art. 9 L. 24/2017."
+  },
+  {
+   "id": "q215",
+   "t": "san",
+   "q": "Le DAT (disposizioni anticipate di trattamento) consentono alla persona maggiorenne e capace di:",
+   "a": [
+    "esprimere le proprie volontà sui trattamenti sanitari in previsione di un'eventuale futura incapacità",
+    "scegliere il medico di base",
+    "rifiutare il pagamento del ticket",
+    "donare il sangue"
+   ],
+   "c": 0,
+   "e": "L. 219/2017; si può indicare un fiduciario."
+  },
+  {
+   "id": "q216",
+   "t": "san",
+   "q": "Ai sensi della L. 219/2017, il consenso informato è documentato:",
+   "a": [
+    "per iscritto o con videoregistrazione o, per la persona con disabilità, con dispositivi che le consentano di comunicare",
+    "solo oralmente",
+    "solo con atto notarile",
+    "non deve essere documentato"
+   ],
+   "c": 0,
+   "e": "Il consenso è inserito nella cartella clinica e nel FSE."
+  },
+  {
+   "id": "q217",
+   "t": "san",
+   "q": "La Carta dei servizi sanitari è:",
+   "a": [
+    "il documento con cui l'azienda indica i servizi offerti, gli standard di qualità e le modalità di tutela degli utenti",
+    "il regolamento interno del personale",
+    "il bilancio d'esercizio",
+    "il piano anticorruzione"
+   ],
+   "c": 0,
+   "e": "Strumento di trasparenza e tutela dell'utente."
+  },
+  {
+   "id": "q218",
+   "t": "san",
+   "q": "Gli IRCCS sono:",
+   "a": [
+    "istituti di ricovero e cura a carattere scientifico, che uniscono ricerca e assistenza di eccellenza",
+    "istituti regionali di contabilità sanitaria",
+    "organi di controllo delle ASL",
+    "istituti di credito per la sanità"
+   ],
+   "c": 0,
+   "e": "Possono avere natura pubblica o privata."
+  },
+  {
+   "id": "q219",
+   "t": "san",
+   "q": "Il Piano sanitario nazionale ha durata:",
+   "a": [
+    "annuale",
+    "biennale",
+    "triennale",
+    "quinquennale"
+   ],
+   "c": 2,
+   "e": "Art. 1 D.Lgs. 502/1992."
+  },
+  {
+   "id": "q220",
+   "t": "san",
+   "q": "Il trattamento sanitario obbligatorio (TSO) per malattia mentale è disposto con:",
+   "a": [
+    "ordinanza del sindaco, su proposta motivata di un medico convalidata da un medico della struttura pubblica",
+    "decreto del prefetto",
+    "delibera del direttore generale",
+    "ordine del questore"
+   ],
+   "c": 0,
+   "e": "L. 180/1978 e artt. 33-35 L. 833/1978; il provvedimento è convalidato dal giudice tutelare."
+  },
+  {
+   "id": "q221",
+   "t": "san",
+   "q": "Quale obbligo del datore di lavoro NON è delegabile ai sensi del D.Lgs. 81/2008?",
+   "a": [
+    "La valutazione di tutti i rischi con elaborazione del DVR e la designazione del RSPP",
+    "L'acquisto dei dispositivi di protezione",
+    "L'organizzazione della formazione",
+    "La gestione delle squadre di emergenza"
+   ],
+   "c": 0,
+   "e": "Art. 17 D.Lgs. 81/2008."
+  },
+  {
+   "id": "q222",
+   "t": "log",
+   "q": "Completa la serie: 1, 1, 2, 3, 5, 8, ?",
+   "a": [
+    "11",
+    "12",
+    "13",
+    "15"
+   ],
+   "c": 2,
+   "e": "Ogni termine è la somma dei due precedenti (Fibonacci): 5 + 8 = 13."
+  },
+  {
+   "id": "q223",
+   "t": "log",
+   "q": "Completa la serie: 5, 10, 8, 16, 14, ?",
+   "a": [
+    "12",
+    "18",
+    "28",
+    "30"
+   ],
+   "c": 2,
+   "e": "Si alternano ×2 e −2: 14 × 2 = 28."
+  },
+  {
+   "id": "q224",
+   "t": "log",
+   "q": "Qual è la negazione di «Tutti i candidati hanno superato la prova»?",
+   "a": [
+    "Almeno un candidato non ha superato la prova",
+    "Nessun candidato ha superato la prova",
+    "Tutti i candidati non hanno superato la prova",
+    "Alcuni candidati hanno superato la prova"
+   ],
+   "c": 0,
+   "e": "Per negare «tutti» basta un controesempio."
+  },
+  {
+   "id": "q225",
+   "t": "log",
+   "q": "Qual è la negazione di «Qualche impiegato è in ferie»?",
+   "a": [
+    "Nessun impiegato è in ferie",
+    "Qualche impiegato non è in ferie",
+    "Tutti gli impiegati sono in ferie",
+    "Almeno un impiegato è in ferie"
+   ],
+   "c": 0,
+   "e": "La negazione di «esiste almeno uno» è «nessuno»."
+  },
+  {
+   "id": "q226",
+   "t": "log",
+   "q": "«Se piove, prendo l'ombrello.» Quale affermazione è logicamente equivalente?",
+   "a": [
+    "Se non prendo l'ombrello, non piove",
+    "Se prendo l'ombrello, piove",
+    "Se non piove, non prendo l'ombrello",
+    "Piove solo se non prendo l'ombrello"
+   ],
+   "c": 0,
+   "e": "È la contronominale: «se A allora B» equivale a «se non B allora non A»."
+  },
+  {
+   "id": "q227",
+   "t": "log",
+   "q": "Un articolo costa 80 € ed è scontato del 25%. Quanto si paga?",
+   "a": [
+    "55 €",
+    "60 €",
+    "64 €",
+    "65 €"
+   ],
+   "c": 1,
+   "e": "80 − 25% di 80 = 80 − 20 = 60 €."
+  },
+  {
+   "id": "q228",
+   "t": "log",
+   "q": "Un prezzo aumenta del 20% e poi diminuisce del 20%. Rispetto al prezzo iniziale è:",
+   "a": [
+    "invariato",
+    "diminuito del 4%",
+    "aumentato del 4%",
+    "diminuito del 2%"
+   ],
+   "c": 1,
+   "e": "1,20 × 0,80 = 0,96, cioè −4%."
+  },
+  {
+   "id": "q229",
+   "t": "log",
+   "q": "Qual è la media aritmetica di 6, 8, 10 e 16?",
+   "a": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "c": 1,
+   "e": "(6 + 8 + 10 + 16) / 4 = 40 / 4 = 10."
+  },
+  {
+   "id": "q230",
+   "t": "log",
+   "q": "Risolvi la proporzione x : 12 = 15 : 20.",
+   "a": [
+    "8",
+    "9",
+    "10",
+    "16"
+   ],
+   "c": 1,
+   "e": "x = 12 × 15 / 20 = 9."
+  },
+  {
+   "id": "q231",
+   "t": "log",
+   "q": "In un ufficio il 60% del personale è composto da donne e gli uomini sono 24. Quante persone lavorano nell'ufficio?",
+   "a": [
+    "40",
+    "48",
+    "60",
+    "64"
+   ],
+   "c": 2,
+   "e": "Gli uomini sono il 40%: 24 / 0,4 = 60."
+  },
+  {
+   "id": "q232",
+   "t": "log",
+   "q": "Un capitale di 2.000 € è investito al 3% annuo di interesse semplice. Quanto interesse matura in 2 anni?",
+   "a": [
+    "60 €",
+    "120 €",
+    "126 €",
+    "200 €"
+   ],
+   "c": 1,
+   "e": "2.000 × 0,03 × 2 = 120 €."
+  },
+  {
+   "id": "q233",
+   "t": "log",
+   "q": "Quanto tempo impiega un'auto a percorrere 240 km a 80 km/h?",
+   "a": [
+    "2 ore",
+    "2 ore e 30 minuti",
+    "3 ore",
+    "3 ore e 20 minuti"
+   ],
+   "c": 2,
+   "e": "240 / 80 = 3 ore."
+  },
+  {
+   "id": "q234",
+   "t": "log",
+   "q": "«Nessun medico è avvocato. Alcuni avvocati sono sindaci.» Quale conclusione è certamente vera?",
+   "a": [
+    "Alcuni sindaci non sono medici",
+    "Nessun sindaco è medico",
+    "Alcuni medici sono sindaci",
+    "Tutti i sindaci sono avvocati"
+   ],
+   "c": 0,
+   "e": "I sindaci che sono avvocati non possono essere medici."
+  },
+  {
+   "id": "q235",
+   "t": "log",
+   "q": "Lanciando due monete, qual è la probabilità di ottenere due teste?",
+   "a": [
+    "1/2",
+    "1/3",
+    "1/4",
+    "1/8"
+   ],
+   "c": 2,
+   "e": "1/2 × 1/2 = 1/4."
+  },
+  {
+   "id": "q236",
+   "t": "log",
+   "q": "Completa la serie: 81, 27, 9, 3, ?",
+   "a": [
+    "0",
+    "1",
+    "1/3",
+    "2"
+   ],
+   "c": 1,
+   "e": "Ogni termine è diviso per 3."
+  },
+  {
+   "id": "q237",
+   "t": "log",
+   "q": "Se 3 penne costano 4,50 €, quanto costano 7 penne?",
+   "a": [
+    "9,50 €",
+    "10 €",
+    "10,50 €",
+    "12 €"
+   ],
+   "c": 2,
+   "e": "Una penna costa 1,50 €; 7 × 1,50 = 10,50 €."
+  },
+  {
+   "id": "q238",
+   "t": "log",
+   "q": "Oggi è martedì. Che giorno sarà tra 10 giorni?",
+   "a": [
+    "Giovedì",
+    "Venerdì",
+    "Sabato",
+    "Lunedì"
+   ],
+   "c": 1,
+   "e": "10 = 7 + 3: martedì + 3 giorni = venerdì."
+  },
+  {
+   "id": "q239",
+   "t": "log",
+   "q": "Quanto valgono i 3/4 dei 2/3 di 120?",
+   "a": [
+    "45",
+    "60",
+    "80",
+    "90"
+   ],
+   "c": 1,
+   "e": "2/3 di 120 = 80; 3/4 di 80 = 60."
+  },
+  {
+   "id": "q240",
+   "t": "log",
+   "q": "Un treno parte alle 22:40 e arriva alle 01:15 del giorno dopo. Quanto dura il viaggio?",
+   "a": [
+    "2 h 25 min",
+    "2 h 35 min",
+    "3 h 15 min",
+    "3 h 35 min"
+   ],
+   "c": 1,
+   "e": "Dalle 22:40 alle 24:00 passano 1 h 20 min, più 1 h 15 min: 2 h 35 min."
+  },
+  {
+   "id": "q241",
+   "t": "log",
+   "q": "Che percentuale è 18 su 72?",
+   "a": [
+    "18%",
+    "20%",
+    "25%",
+    "30%"
+   ],
+   "c": 2,
+   "e": "18 / 72 = 0,25."
+  },
+  {
+   "id": "q242",
+   "t": "log",
+   "q": "Completa la serie: 2, 6, 12, 20, 30, ?",
+   "a": [
+    "36",
+    "40",
+    "42",
+    "48"
+   ],
+   "c": 2,
+   "e": "Le differenze sono +4, +6, +8, +10, quindi +12; oppure n × (n + 1): 6 × 7 = 42."
+  },
+  {
+   "id": "q243",
+   "t": "log",
+   "q": "Risolvi: 3x − 7 = 11.",
+   "a": [
+    "x = 4",
+    "x = 6",
+    "x = 5",
+    "x = 3"
+   ],
+   "c": 1,
+   "e": "3x = 18, quindi x = 6."
+  },
+  {
+   "id": "q244",
+   "t": "log",
+   "q": "Marco è più alto di Luca e Luca è più alto di Paolo. Chi è il più basso?",
+   "a": [
+    "Marco",
+    "Luca",
+    "Paolo",
+    "Non si può stabilire"
+   ],
+   "c": 2,
+   "e": "Relazione transitiva: Marco > Luca > Paolo."
+  },
+  {
+   "id": "q245",
+   "t": "log",
+   "q": "Quante sono le Regioni italiane?",
+   "a": [
+    "19",
+    "20",
+    "21",
+    "22"
+   ],
+   "c": 1,
+   "e": "15 a statuto ordinario e 5 a statuto speciale."
+  },
+  {
+   "id": "q246",
+   "t": "log",
+   "q": "Il referendum istituzionale tra Monarchia e Repubblica si tenne il:",
+   "a": [
+    "25 aprile 1945",
+    "2 giugno 1946",
+    "1° gennaio 1948",
+    "18 aprile 1948"
+   ],
+   "c": 1,
+   "e": "Lo stesso giorno fu eletta l'Assemblea costituente; per la prima volta votarono a livello nazionale anche le donne."
+  },
+  {
+   "id": "q247",
+   "t": "log",
+   "q": "Il Trattato di Roma, che istituì la Comunità economica europea, fu firmato nel:",
+   "a": [
+    "1951",
+    "1957",
+    "1992",
+    "2007"
+   ],
+   "c": 1,
+   "e": "25 marzo 1957."
+  },
+  {
+   "id": "q248",
+   "t": "log",
+   "q": "L'Unione europea è stata istituita dal Trattato di:",
+   "a": [
+    "Roma (1957)",
+    "Maastricht (1992)",
+    "Lisbona (2007)",
+    "Nizza (2001)"
+   ],
+   "c": 1,
+   "e": "Firmato il 7 febbraio 1992, in vigore dal 1993."
+  },
+  {
+   "id": "q249",
+   "t": "log",
+   "q": "Le banconote e le monete in euro sono entrate in circolazione il:",
+   "a": [
+    "1° gennaio 1999",
+    "1° gennaio 2002",
+    "1° gennaio 2001",
+    "1° luglio 2002"
+   ],
+   "c": 1,
+   "e": "Dal 1999 l'euro esisteva come moneta scritturale."
+  },
+  {
+   "id": "q250",
+   "t": "log",
+   "q": "La sede ufficiale del Parlamento europeo, dove si tengono le sessioni plenarie, è:",
+   "a": [
+    "Bruxelles",
+    "Strasburgo",
+    "Lussemburgo",
+    "Francoforte"
+   ],
+   "c": 1,
+   "e": "Commissioni e alcune sessioni si svolgono a Bruxelles; il Segretariato è a Lussemburgo."
+  }
+ ]
+}
