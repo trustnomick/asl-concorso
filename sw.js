@@ -1,5 +1,5 @@
 // Cambia il numero di versione ogni volta che aggiorni i file o i quesiti.
-const CACHE = 'aslquiz-v3';
+const CACHE = 'aslquiz-v4';
 const ASSETS = [
   './', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest',
   'data/questions.json', 'data/theory.json', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'
