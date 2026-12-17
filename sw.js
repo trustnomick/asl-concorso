@@ -1,12 +1,23 @@
 // Cambia il numero di versione ogni volta che aggiorni i file o i quesiti.
-const CACHE = 'aslquiz-v2';
+const CACHE = 'aslquiz-v3';
 const ASSETS = [
   './', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest',
   'data/questions.json', 'data/theory.json', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'
 ];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
+  // Mette in cache anche tutti i testi delle norme elencati in data/norme/index.json
+  e.waitUntil(caches.open(CACHE).then(async c => {
+    await c.addAll(ASSETS);
+    try {
+      const r = await fetch('data/norme/index.json', { cache: 'no-cache' });
+      if (r.ok) {
+        await c.put('data/norme/index.json', r.clone());
+        const idx = await r.json();
+        await c.addAll(idx.norme.map(n => 'data/norme/' + n.id + '.json'));
+      }
+    } catch (err) { /* nessuna norma: si prosegue */ }
+  }).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', e => {

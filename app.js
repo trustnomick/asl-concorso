@@ -11,6 +11,8 @@ const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
 let DATA = null;
 let BY_ID = {};
 let THEORY = null; // { chapters: [...] }
+let NORME = null;  // indice delle norme { norme: [...] }
+const NCACHE = {}; // testi delle norme già caricati, per id
 let state = loadState();
 let S = null;     // sessione di studio
 let SIM = null;   // simulazione in corso
@@ -95,6 +97,7 @@ function viewHome() {
   <button class="btn primary" data-a="startDue" ${due + fresh ? '' : 'disabled'}>Ripasso di oggi
     <small>${due} da ripassare · ${fresh} nuovi disponibili</small></button>
   ${THEORY ? `<button class="btn" data-a="viewTheory">Teoria<small>${THEORY.chapters.length} capitoli · ${THEORY.chapters.filter(c => state.read[c.id]).length} letti</small></button>` : ''}
+  ${NORME ? `<button class="btn" data-a="viewNorme">Norme<small>${NORME.norme.length} testi ufficiali, articolo per articolo</small></button>` : ''}
   <button class="btn" data-a="viewTopics">Studia per materia<small>Risposta e spiegazione subito dopo ogni quesito</small></button>
   <button class="btn" data-a="viewSimSetup">Simulazione d'esame<small>Timer, punteggio su 50, soglia 35/50</small></button>
   <button class="btn" data-a="startWrong" ${wrong ? '' : 'disabled'}>Ripassa gli errori<small>${wrong} quesiti sbagliati l'ultima volta</small></button>
@@ -158,6 +161,95 @@ function viewChapter(i, sec) {
   ${c.t ? `<button class="btn center" data-a="startTopic" data-k="${c.t}">Allenati: ${esc(DATA.topics[c.t])}</button>` : ''}
   ${next ? `<button class="btn center" data-a="openChap" data-k="${i + 1}">Capitolo successivo ›</button>` : ''}`);
   if (sec !== undefined) { const el = document.getElementById('s' + sec); if (el && el.scrollIntoView) el.scrollIntoView(); }
+}
+
+/* ----- norme ----- */
+async function loadNorma(id) {
+  if (NCACHE[id]) return NCACHE[id];
+  const r = await fetch('data/norme/' + id + '.json');
+  if (!r.ok) throw new Error(r.status);
+  return (NCACHE[id] = await r.json());
+}
+const artLabel = a => 'Art. ' + a.n;
+const normN = s => norm(s).replace(/[\s.\-]+/g, '');  // "21 octies" == "21-octies"
+const textHtml = t => t.split(/\n+/).filter(Boolean).map(p => `<p>${esc(p)}</p>`).join('');
+
+function viewNorme() {
+  const list = NORME.norme.map(n => `<button class="btn" data-a="openNorma" data-k="${n.id}">${esc(n.short)}
+      <small>${esc(n.desc)} · ${n.n} articoli</small></button>`).join('');
+  setView(`${header('Norme', 'Testi ufficiali da Normattiva', 'home')}
+  <input id="nsearch" class="search" type="search" placeholder="Cerca in tutte le norme (es. silenzio assenso)" autocomplete="off">
+  <div id="nresults"></div>
+  <div id="nlist">${list}
+  <p class="muted">Testo vigente alla data indicata in ogni norma. Per atti con valore legale fa fede la Gazzetta Ufficiale.</p></div>`);
+  const inp = document.getElementById('nsearch');
+  let timer = null;
+  inp.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => searchAll(inp.value), 250); });
+}
+
+async function searchAll(raw) {
+  const q = norm(raw.trim());
+  const res = document.getElementById('nresults'), lst = document.getElementById('nlist');
+  if (!res) return;
+  if (q.length < 3) { res.innerHTML = ''; lst.hidden = false; return; }
+  lst.hidden = true;
+  res.innerHTML = '<p class="muted">Ricerca…</p>';
+  const hits = [];
+  for (const meta of NORME.norme) {
+    let doc; try { doc = await loadNorma(meta.id); } catch (e) { continue; }
+    doc.art.forEach((a, i) => {
+      const body = norm(a.x), pos = body.indexOf(q);
+      if (pos >= 0 || norm(a.r || '').includes(q)) {
+        const p = Math.max(0, pos);
+        hits.push(`<button class="btn" data-a="openArt" data-k="${meta.id}" data-s="${i}">${esc(meta.short)} · ${esc(artLabel(a))}${a.r ? ' – ' + esc(a.r) : ''}
+          <small>…${esc(a.x.replace(/\n/g, ' ').slice(Math.max(0, p - 50), p + 90))}…</small></button>`);
+      }
+    });
+  }
+  if (norm(document.getElementById('nsearch')?.value || '').trim() !== q) return; // testo cambiato nel frattempo
+  res.innerHTML = hits.length ? `<p class="muted">${hits.length} articoli trovati${hits.length > 60 ? ' (primi 60)' : ''}</p>` + hits.slice(0, 60).join('') : '<p class="muted">Nessun risultato.</p>';
+}
+
+async function viewNorma(id) {
+  const meta = NORME.norme.find(n => n.id === id);
+  setView(`${header(meta.short, meta.desc, 'viewNorme')}<p class="loading">Caricamento…</p>`);
+  let doc;
+  try { doc = await loadNorma(id); } catch (e) { setView(`${header(meta.short, '', 'viewNorme')}<p class="muted">Testo non disponibile offline. Riprova con la connessione attiva.</p>`); return; }
+  const rows = () => {
+    let html = '', lastCap = null;
+    doc.art.forEach((a, i) => {
+      if (a.cap && a.cap !== lastCap) { html += `<h3 class="cap">${esc(a.cap)}</h3>`; lastCap = a.cap; }
+      html += `<button class="art" data-a="openArt" data-k="${id}" data-s="${i}"><b>${esc(artLabel(a))}</b>${a.r ? `<span>${esc(a.r)}</span>` : ''}</button>`;
+    });
+    return html;
+  };
+  setView(`${header(meta.short, meta.title, 'viewNorme')}
+  <input id="asearch" class="search" type="search" placeholder="Numero o parola (es. 21-octies, revoca)" autocomplete="off">
+  <div id="alist">${rows()}</div>
+  <p class="muted">${esc(meta.agg || '')} · <a href="${esc(meta.url)}" target="_blank" rel="noopener">Apri su Normattiva</a></p>`);
+  const inp = document.getElementById('asearch');
+  inp.addEventListener('input', () => {
+    const q = inp.value.trim(), list = document.getElementById('alist');
+    if (!q) { list.innerHTML = rows(); return; }
+    const qn = normN(q), qt = norm(q);
+    const out = doc.art.map((a, i) => ({ a, i })).filter(({ a }) =>
+      normN(a.n) === qn || normN(a.n).startsWith(qn) && /^\d/.test(qn) || norm(a.r || '').includes(qt) || (qt.length >= 3 && norm(a.x).includes(qt)));
+    list.innerHTML = out.length ? out.map(({ a, i }) => `<button class="art" data-a="openArt" data-k="${id}" data-s="${i}"><b>${esc(artLabel(a))}</b>${a.r ? `<span>${esc(a.r)}</span>` : ''}</button>`).join('') : '<p class="muted">Nessun articolo trovato.</p>';
+  });
+}
+
+async function viewArt(id, i) {
+  const meta = NORME.norme.find(n => n.id === id);
+  const doc = await loadNorma(id);
+  const a = doc.art[i];
+  if (!a) return viewNorma(id);
+  setView(`${header(`${meta.short} · ${artLabel(a)}`, a.cap || '', 'openNorma:' + id)}
+  ${a.r ? `<div class="rubrica">${esc(a.r)}</div>` : ''}
+  <article class="legal">${textHtml(a.x)}</article>
+  <div class="bar"><div class="inner">
+    <button class="btn center" data-a="openArt" data-k="${id}" data-s="${i - 1}" ${i > 0 ? '' : 'disabled'}>‹ Art. prec.</button>
+    <button class="btn center" data-a="openArt" data-k="${id}" data-s="${i + 1}" ${i < doc.art.length - 1 ? '' : 'disabled'}>Art. succ. ›</button>
+  </div></div>`);
 }
 
 /* ----- studio ----- */
@@ -344,8 +436,12 @@ function exportBackup() {
 document.addEventListener('click', e => {
   const el = e.target.closest('[data-a]');
   if (!el || el.disabled) return;
-  const a = el.dataset.a, k = el.dataset.k;
+  let a = el.dataset.a, k = el.dataset.k;
+  if (a.startsWith('openNorma:')) { k = a.slice(10); a = 'openNorma'; }
   switch (a) {
+    case 'viewNorme': viewNorme(); break;
+    case 'openNorma': viewNorma(k); break;
+    case 'openArt': viewArt(k, parseInt(el.dataset.s, 10)); break;
     case 'home': viewHome(); break;
     case 'dismissHint': state.hintDismissed = true; saveState(); viewHome(); break;
     case 'viewTopics': viewTopics(); break;
@@ -413,6 +509,10 @@ async function boot() {
       const t = await fetch('data/theory.json', { cache: 'no-cache' });
       if (t.ok) THEORY = await t.json();
     } catch (e) { THEORY = null; }
+    try {
+      const n = await fetch('data/norme/index.json', { cache: 'no-cache' });
+      if (n.ok) NORME = await n.json();
+    } catch (e) { NORME = null; }
     viewHome();
   } catch (e) {
     $app.innerHTML = `<p class="loading">Impossibile caricare i quesiti.<br>Controlla la connessione e riprova.</p>
